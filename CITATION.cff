@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "UCUM conformance: unit conversion and validation in open-source FHIR and clinical stacks"
+authors:
+  - name: Frostbyrne
+version: 1.0.0
+date-released: 2026-12-09
+repository-code: "https://github.com/Frostbyrne/ucum-conformance"
+license: MIT
