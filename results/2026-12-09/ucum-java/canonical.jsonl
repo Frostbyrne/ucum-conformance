@@ -1,0 +1,428 @@
+{"id":"N001","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"310.15","unit":"K","commensurable":null,"msg":""}
+{"id":"N002","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"310.35","unit":"K","commensurable":null,"msg":""}
+{"id":"N003","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"311.65","unit":"K","commensurable":null,"msg":""}
+{"id":"N004","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"273.15","unit":"K","commensurable":null,"msg":""}
+{"id":"N005","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"233.15","unit":"K","commensurable":null,"msg":""}
+{"id":"N006","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"310.150000000000000000000024812","unit":"K","commensurable":null,"msg":""}
+{"id":"N007","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"311.150000000000000000000024892","unit":"K","commensurable":null,"msg":""}
+{"id":"N008","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"373.150000000000000000000029852","unit":"K","commensurable":null,"msg":""}
+{"id":"N009","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"273.150000000000000000000021852","unit":"K","commensurable":null,"msg":""}
+{"id":"N010","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"233.150000000000000000000018652","unit":"K","commensurable":null,"msg":""}
+{"id":"N011","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"311.483333333333333333333358252","unit":"K","commensurable":null,"msg":""}
+{"id":"N012","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"310.15","unit":"K","commensurable":null,"msg":""}
+{"id":"N013","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Not handled yet (special unit with offset from 0 at intersect)"}
+{"id":"N014","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1800","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N015","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"3312177418000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N016","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"12","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N017","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"84309970640000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N018","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"84309970640000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N019","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"4500000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N020","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"250000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N021","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"135000","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N022","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.065","unit":"","commensurable":null,"msg":""}
+{"id":"N023","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0480","unit":"","commensurable":null,"msg":""}
+{"id":"N024","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.778","unit":"m","commensurable":null,"msg":""}
+{"id":"N025","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.6764","unit":"m","commensurable":null,"msg":""}
+{"id":"N026","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"68038.8555","unit":"g","commensurable":null,"msg":""}
+{"id":"N027","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"340.1942775","unit":"g","commensurable":null,"msg":""}
+{"id":"N028","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"72000","unit":"g","commensurable":null,"msg":""}
+{"id":"N029","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"453.59237","unit":"g","commensurable":null,"msg":""}
+{"id":"N030","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"15998640","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N031","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"980665","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N032","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"101325000","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N033","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N034","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000231481481481481481481482","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N035","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000000000833333333333333333333335","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N036","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"8368000000","unit":"g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N037","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"31557600","unit":"s","commensurable":null,"msg":""}
+{"id":"N038","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"2629800","unit":"s","commensurable":null,"msg":""}
+{"id":"N039","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1209600","unit":"s","commensurable":null,"msg":""}
+{"id":"N040","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"5400","unit":"s","commensurable":null,"msg":""}
+{"id":"N041","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"4456384162400000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N042","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"401476050666666666666.668","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N043","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1204428152000000000000","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N044","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N045","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N046","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1500","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N047","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.009","unit":"","commensurable":null,"msg":""}
+{"id":"N048","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"3","unit":"","commensurable":null,"msg":""}
+{"id":"N049","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.5","unit":"g","commensurable":null,"msg":""}
+{"id":"N050","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N051","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N052","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N053","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cc': The unit 'cc' is unknown' at position 0"}
+{"id":"N054","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mcg': The unit 'mcg' is unknown' at position 0"}
+{"id":"N055","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"100000","unit":"C-1.g.s-1","commensurable":null,"msg":""}
+{"id":"N056","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '[degC]': The unit '[degC]' is unknown' at position 0"}
+{"id":"N057","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N058","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N059","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N060","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N061","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N062","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N063","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N064","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N065","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N066","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N067","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N068","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N069","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N070","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N071","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N072","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N073","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000","unit":"g-1","commensurable":null,"msg":""}
+{"id":"N074","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N075","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"6970070324074074.07407407","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N076","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"6970070324074074.07407407","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N077","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000115740740740740740740741","unit":"g.s-1","commensurable":null,"msg":""}
+{"id":"N078","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00001157407407407407407407407407407","unit":"g.s-1","commensurable":null,"msg":""}
+{"id":"N079","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000115740740740740740740741","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N080","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"","commensurable":null,"msg":""}
+{"id":"N081","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"","commensurable":null,"msg":""}
+{"id":"N082","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000000000000000000000166053906717384666379004","unit":"g","commensurable":null,"msg":""}
+{"id":"N083","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"","commensurable":null,"msg":""}
+{"id":"N084","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000000000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N085","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000000000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N086","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000001","unit":"g","commensurable":null,"msg":""}
+{"id":"N087","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000000000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N088","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000277777777777777777777778","unit":"m.s-1","commensurable":null,"msg":""}
+{"id":"N089","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"s","commensurable":null,"msg":""}
+{"id":"N090","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"3600","unit":"s","commensurable":null,"msg":""}
+{"id":"N091","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"86400","unit":"s","commensurable":null,"msg":""}
+{"id":"N092","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"","commensurable":null,"msg":""}
+{"id":"N093","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000001","unit":"","commensurable":null,"msg":""}
+{"id":"N094","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"100000","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N095","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"101325000","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N096","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"6894757","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N097","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"g","commensurable":null,"msg":""}
+{"id":"N098","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"g","commensurable":null,"msg":""}
+{"id":"N099","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000001","unit":"g","commensurable":null,"msg":""}
+{"id":"N100","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01","unit":"m","commensurable":null,"msg":""}
+{"id":"N101","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m","commensurable":null,"msg":""}
+{"id":"N102","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"m","commensurable":null,"msg":""}
+{"id":"N103","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g.m-2","commensurable":null,"msg":""}
+{"id":"N104","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m2","commensurable":null,"msg":""}
+{"id":"N105","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000166666666666666666666667","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N106","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000166666666666666666666667","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N107","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N108","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000277777777777777777777778","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N109","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000010","unit":"g-1.m3","commensurable":null,"msg":""}
+{"id":"N110","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000000277777777777777777777778","unit":"g-1.m3.s-1","commensurable":null,"msg":""}
+{"id":"N111","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000166666666666666666666667","unit":"g-1.m3.s-1","commensurable":null,"msg":""}
+{"id":"N112","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"","commensurable":null,"msg":""}
+{"id":"N113","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000115740740740740740740741","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N114","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000000166666666666666666666667","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N115","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"2788028129.62962962962964","unit":"g-1.s-2","commensurable":null,"msg":""}
+{"id":"N116","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"g.m-2","commensurable":null,"msg":""}
+{"id":"N117","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000115740740740740740740741","unit":"g.m-2.s-1","commensurable":null,"msg":""}
+{"id":"N118","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000005","unit":"m3","commensurable":null,"msg":""}
+{"id":"N119","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000000833333333333333333333333","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N120","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000493","unit":"m3","commensurable":null,"msg":""}
+{"id":"N121","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000148","unit":"m3","commensurable":null,"msg":""}
+{"id":"N122","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000295","unit":"m3","commensurable":null,"msg":""}
+{"id":"N123","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0002368","unit":"m3","commensurable":null,"msg":""}
+{"id":"N124","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.003785411784","unit":"m3","commensurable":null,"msg":""}
+{"id":"N125","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"48.4259259259259259259259","unit":"g.m2.s-3","commensurable":null,"msg":""}
+{"id":"N126","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"4184000","unit":"g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N127","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N128","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N129","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g.m2.s-3","commensurable":null,"msg":""}
+{"id":"N130","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"C-1.g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N131","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"C-1.g.m2.s-2","commensurable":null,"msg":""}
+{"id":"N132","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"C-2.g.m2.s-1","commensurable":null,"msg":""}
+{"id":"N133","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"100000000","unit":"g.m-4.s-1","commensurable":null,"msg":""}
+{"id":"N134","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"100000000","unit":"g.m-4.s-1","commensurable":null,"msg":""}
+{"id":"N135","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"7999320000","unit":"g.m-4.s-1","commensurable":null,"msg":""}
+{"id":"N136","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000166666666666666666666667","unit":"m.s-1","commensurable":null,"msg":""}
+{"id":"N137","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N138","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01666666666666666666666666666667","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N139","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01666666666666666666666666666667","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N140","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01666666666666666666666666666667","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N141","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N142","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000277777777777777777777778","unit":"g.m-3.s-1","commensurable":null,"msg":""}
+{"id":"N143","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N144","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"m2","commensurable":null,"msg":""}
+{"id":"N145","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0001","unit":"m2","commensurable":null,"msg":""}
+{"id":"N146","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.09290304","unit":"m2","commensurable":null,"msg":""}
+{"id":"N147","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.09290304","unit":"m2","commensurable":null,"msg":""}
+{"id":"N148","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000","unit":"g-1","commensurable":null,"msg":""}
+{"id":"N149","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000","unit":"g-1","commensurable":null,"msg":""}
+{"id":"N150","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N151","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.1","unit":"","commensurable":null,"msg":""}
+{"id":"N152","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000000005833333333333333333333345","unit":"g-1.m3.s-1","commensurable":null,"msg":""}
+{"id":"N153","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N154","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"100","unit":"m2","commensurable":null,"msg":""}
+{"id":"N155","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N156","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N157","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N158","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N159","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N160","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N161","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N162","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N163","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N164","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N165","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N166","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N167","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N168","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"","commensurable":null,"msg":""}
+{"id":"N169","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"","commensurable":null,"msg":""}
+{"id":"N170","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"","commensurable":null,"msg":""}
+{"id":"N171","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"","commensurable":null,"msg":""}
+{"id":"N172","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"","commensurable":null,"msg":""}
+{"id":"N173","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N174","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"","commensurable":null,"msg":""}
+{"id":"N175","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.010","unit":"","commensurable":null,"msg":""}
+{"id":"N176","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N177","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N178","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"","commensurable":null,"msg":""}
+{"id":"N179","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01","unit":"","commensurable":null,"msg":""}
+{"id":"N180","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01","unit":"","commensurable":null,"msg":""}
+{"id":"N181","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N182","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N183","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N184","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N185","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N186","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666666666.7","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N187","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666.6666667","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N188","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666666.6667","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N189","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666666666.7","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N190","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N191","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000000","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N192","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666.6666667","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N193","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N194","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N195","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N196","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N197","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"g-1","commensurable":null,"msg":""}
+{"id":"N198","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00001157407407407407407407407407407","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N199","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N200","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N201","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N202","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N203","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N204","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N205","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N206","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N207","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N208","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N209","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N210","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N211","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000166666666666666666666667","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N212","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000010","unit":"m3.s-1","commensurable":null,"msg":""}
+{"id":"N213","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01","unit":"","commensurable":null,"msg":""}
+{"id":"N214","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.01","unit":"","commensurable":null,"msg":""}
+{"id":"N215","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"","commensurable":null,"msg":""}
+{"id":"N216","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0010","unit":"","commensurable":null,"msg":""}
+{"id":"N217","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000000000000000000000166053906717384666379004","unit":"g","commensurable":null,"msg":""}
+{"id":"N218","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N219","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N220","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N221","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N222","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N223","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"","commensurable":null,"msg":""}
+{"id":"N224","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N225","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g","commensurable":null,"msg":""}
+{"id":"N226","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N227","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N228","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00003472222222222222222222222222222","unit":"g.s-1","commensurable":null,"msg":""}
+{"id":"N229","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N230","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N231","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00000000963391136801541425818884","unit":"m.s-1","commensurable":null,"msg":""}
+{"id":"N232","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1.0","unit":"m.s-2","commensurable":null,"msg":""}
+{"id":"N233","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"g-1.m.s","commensurable":null,"msg":""}
+{"id":"N234","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"g","commensurable":null,"msg":""}
+{"id":"N235","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g-1","commensurable":null,"msg":""}
+{"id":"N236","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.00001157407407407407407407407407407","unit":"s-1","commensurable":null,"msg":""}
+{"id":"N237","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.5","unit":"","commensurable":null,"msg":""}
+{"id":"N238","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"2","unit":"m","commensurable":null,"msg":""}
+{"id":"N239","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"5000","unit":"","commensurable":null,"msg":""}
+{"id":"N240","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m-1","commensurable":null,"msg":""}
+{"id":"N241","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m","commensurable":null,"msg":""}
+{"id":"N242","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m","commensurable":null,"msg":""}
+{"id":"N243","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N244","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N245","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0864","unit":"s","commensurable":null,"msg":""}
+{"id":"N246","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"150.000000000000000000000000000012","unit":"g.s","commensurable":null,"msg":""}
+{"id":"N247","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000012166666666666666666666691","unit":"m5.s-1","commensurable":null,"msg":""}
+{"id":"N248","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0","unit":"g","commensurable":null,"msg":""}
+{"id":"N249","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.005","unit":"g","commensurable":null,"msg":""}
+{"id":"N250","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m","commensurable":null,"msg":""}
+{"id":"N251","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"","commensurable":null,"msg":""}
+{"id":"N252","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0000000000000000000016605390666","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N253","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000001","unit":"C-2.g.m2","commensurable":null,"msg":""}
+{"id":"N254","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"C","commensurable":null,"msg":""}
+{"id":"N255","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"C2.g-1.m-2.s2","commensurable":null,"msg":""}
+{"id":"N256","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"K.m-3","commensurable":null,"msg":""}
+{"id":"N257","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10000000000","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N258","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"m3","commensurable":null,"msg":""}
+{"id":"N259","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"m3","commensurable":null,"msg":""}
+{"id":"N260","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0174532925199432957692369","unit":"rad","commensurable":null,"msg":""}
+{"id":"N261","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N262","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10000","unit":"g.m-3","commensurable":null,"msg":""}
+{"id":"N263","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m2.s-2","commensurable":null,"msg":""}
+{"id":"N264","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N265","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"cd","commensurable":null,"msg":""}
+{"id":"N266","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.000000001","unit":"g","commensurable":null,"msg":""}
+{"id":"N267","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"30000000000","unit":"m-3","commensurable":null,"msg":""}
+{"id":"N268","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000000000","unit":"K.m-3","commensurable":null,"msg":""}
+{"id":"N269","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1000","unit":"C-1.g.m.s-1","commensurable":null,"msg":""}
+{"id":"N270","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.02","unit":"g.m-1.s-2","commensurable":null,"msg":""}
+{"id":"N271","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N272","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"10036901266666666666.6667","unit":"m-3.s-1","commensurable":null,"msg":""}
+{"id":"N273","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.0001","unit":"m3","commensurable":null,"msg":""}
+{"id":"N274","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"m3","commensurable":null,"msg":""}
+{"id":"N275","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Not handled yet (special unit with offset from 0 at intersect)"}
+{"id":"N276","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Not handled yet (special unit with offset from 0 at intersect)"}
+{"id":"N277","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"602214076000000000000000","unit":"","commensurable":null,"msg":""}
+{"id":"N278","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mcg/mL': The unit 'mcg' is unknown' at position 0"}
+{"id":"N279","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mcg/kg/min': The unit 'mcg' is unknown' at position 0"}
+{"id":"N280","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cc/h': The unit 'cc' is unknown' at position 0"}
+{"id":"N281","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'UG/DL': The unit 'UG' is unknown' at position 0"}
+{"id":"N282","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'MG/DL': The unit 'DL' is unknown' at position 3"}
+{"id":"N283","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg/DL': The unit 'DL' is unknown' at position 3"}
+{"id":"N284","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Mg/DL': The unit 'DL' is unknown' at position 3"}
+{"id":"N285","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'IU/L': The unit 'IU' is unknown' at position 0"}
+{"id":"N286","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'IU': The unit 'IU' is unknown' at position 0"}
+{"id":"N287","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'iU': The unit 'iU' is unknown' at position 0"}
+{"id":"N288","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'IU/mL': The unit 'IU' is unknown' at position 0"}
+{"id":"N289","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mIU/L': The unit 'mIU' is unknown' at position 0"}
+{"id":"N290","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mIU/mL': The unit 'mIU' is unknown' at position 0"}
+{"id":"N291","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'uIU/mL': The unit 'uIU' is unknown' at position 0"}
+{"id":"N292","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kIU/L': The unit 'kIU' is unknown' at position 0"}
+{"id":"N293","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'KU/L': The unit 'KU' is unknown' at position 0"}
+{"id":"N294","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'units/mL': The unit 'units' is unknown' at position 0"}
+{"id":"N295","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'unit': The unit 'unit' is unknown' at position 0"}
+{"id":"N296","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mEq/L': The unit 'mEq' is unknown' at position 0"}
+{"id":"N297","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mEQ/L': The unit 'mEQ' is unknown' at position 0"}
+{"id":"N298","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'MEQ/L': The unit 'MEQ' is unknown' at position 0"}
+{"id":"N299","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mOsm/kg': The unit 'mOsm' is unknown' at position 0"}
+{"id":"N300","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Osm': The unit 'Osm' is unknown' at position 0"}
+{"id":"N301","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '10E3/uL': The unit '10E' is unknown' at position 0"}
+{"id":"N302","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '10e3/uL': The unit '10e' is unknown' at position 0"}
+{"id":"N303","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'x10*9/L': The unit 'x' is unknown' at position 0"}
+{"id":"N304","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '10**3/uL': The unit '10**' is unknown' at position 0"}
+{"id":"N305","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '10+3/uL': Expected '/' or '.'' at position 2"}
+{"id":"N306","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'k/uL': The unit 'k' is unknown' at position 0"}
+{"id":"N307","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'M/uL': The unit 'M' is unknown' at position 0"}
+{"id":"N308","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'thou/uL': The unit 'thou' is unknown' at position 0"}
+{"id":"N309","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mmHg': The unit 'mmHg' is unknown' at position 0"}
+{"id":"N310","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mm Hg': unexpected character ' ' at position 2"}
+{"id":"N311","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mm_Hg': The unit 'mm_Hg' is unknown' at position 0"}
+{"id":"N312","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mm[HG]': The unit 'mm[HG]' is unknown' at position 0"}
+{"id":"N313","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mmhg': The unit 'mmhg' is unknown' at position 0"}
+{"id":"N314","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cmH2O': The unit 'cmH' is unknown' at position 0"}
+{"id":"N315","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cm[H20]': The unit 'cm[H20]' is unknown' at position 0"}
+{"id":"N316","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cmH20': The unit 'cmH' is unknown' at position 0"}
+{"id":"N317","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'degC': The unit 'degC' is unknown' at position 0"}
+{"id":"N318","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'deg C': unexpected character ' ' at position 3"}
+{"id":"N319","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '°C': unexpected character '°' at position 0"}
+{"id":"N320","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'C°': unexpected character '°' at position 1"}
+{"id":"N321","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'degF': The unit 'degF' is unknown' at position 0"}
+{"id":"N322","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'F°': unexpected character '°' at position 1"}
+{"id":"N323","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'cel': The unit 'cel' is unknown' at position 0"}
+{"id":"N324","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'CEL': The unit 'CEL' is unknown' at position 0"}
+{"id":"N325","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Celsius': The unit 'Celsius' is unknown' at position 0"}
+{"id":"N326","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg / dL': unexpected character ' ' at position 2"}
+{"id":"N327","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit ' mg/dL': unexpected character ' ' at position 0"}
+{"id":"N328","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg/dL ': unexpected character ' ' at position 5"}
+{"id":"N329","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg\u0009dL': unexpected character '\u0009' at position 2"}
+{"id":"N330","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'µg/L': unexpected character 'µ' at position 0"}
+{"id":"N331","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'μg/L': unexpected character 'μ' at position 0"}
+{"id":"N332","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'µmol/L': unexpected character 'µ' at position 0"}
+{"id":"N333","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mM': The unit 'mM' is unknown' at position 0"}
+{"id":"N334","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'uM': The unit 'uM' is unknown' at position 0"}
+{"id":"N335","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'nM': The unit 'nM' is unknown' at position 0"}
+{"id":"N336","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'M': The unit 'M' is unknown' at position 0"}
+{"id":"N337","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mmol/kg[H2O]': The unit 'kg[H2O]' is unknown' at position 5"}
+{"id":"N338","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mosm/kg[H2O]': The unit 'kg[H2O]' is unknown' at position 5"}
+{"id":"N339","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kg[H2O]': The unit 'kg[H2O]' is unknown' at position 0"}
+{"id":"N340","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'gm': The unit 'gm' is unknown' at position 0"}
+{"id":"N341","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'gm/dL': The unit 'gm' is unknown' at position 0"}
+{"id":"N342","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'gr': The unit 'gr' is unknown' at position 0"}
+{"id":"N343","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'lb': The unit 'lb' is unknown' at position 0"}
+{"id":"N344","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'lbs': The unit 'lbs' is unknown' at position 0"}
+{"id":"N345","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'in': The unit 'in' is unknown' at position 0"}
+{"id":"N346","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'inch': The unit 'inch' is unknown' at position 0"}
+{"id":"N347","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'oz': The unit 'oz' is unknown' at position 0"}
+{"id":"N348","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kg/m^2': The unit 'm^' is unknown' at position 3"}
+{"id":"N349","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kg/m**2': The unit 'm**' is unknown' at position 3"}
+{"id":"N350","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kg/(m^2)': The unit 'm^' is unknown' at position 4"}
+{"id":"N351","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kg/sq.m': The unit 'sq' is unknown' at position 3"}
+{"id":"N352","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mL/min/1.73m2': The unit '73m' is unknown' at position 9"}
+{"id":"N353","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mL/min/1.73 m2': unexpected character ' ' at position 11"}
+{"id":"N354","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mL/min/1,73m2': unexpected character ',' at position 8"}
+{"id":"N355","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mL/24h': The unit '24h' is unknown' at position 3"}
+{"id":"N356","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'g/24h': The unit '24h' is unknown' at position 2"}
+{"id":"N357","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg/12h': The unit '12h' is unknown' at position 3"}
+{"id":"N358","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '/24h': The unit '24h' is unknown' at position 1"}
+{"id":"N359","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'hr': The unit 'hr' is unknown' at position 0"}
+{"id":"N360","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'hrs': The unit 'hrs' is unknown' at position 0"}
+{"id":"N361","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'sec': The unit 'sec' is unknown' at position 0"}
+{"id":"N362","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'secs': The unit 'secs' is unknown' at position 0"}
+{"id":"N363","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'yr': The unit 'yr' is unknown' at position 0"}
+{"id":"N364","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'yrs': The unit 'yrs' is unknown' at position 0"}
+{"id":"N365","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'day': The unit 'day' is unknown' at position 0"}
+{"id":"N366","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'days': The unit 'days' is unknown' at position 0"}
+{"id":"N367","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'week': The unit 'week' is unknown' at position 0"}
+{"id":"N368","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'month': The unit 'month' is unknown' at position 0"}
+{"id":"N369","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'year': The unit 'year' is unknown' at position 0"}
+{"id":"N370","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'bpm': The unit 'bpm' is unknown' at position 0"}
+{"id":"N371","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'beats/min': The unit 'beats' is unknown' at position 0"}
+{"id":"N372","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '/hpf': The unit 'hpf' is unknown' at position 1"}
+{"id":"N373","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '/HPF': The unit 'HPF' is unknown' at position 1"}
+{"id":"N374","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'hpf': The unit 'hpf' is unknown' at position 0"}
+{"id":"N375","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'percent': The unit 'percent' is unknown' at position 0"}
+{"id":"N376","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'pct': The unit 'pct' is unknown' at position 0"}
+{"id":"N377","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'ppm': The unit 'ppm' is unknown' at position 0"}
+{"id":"N378","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'ppb': The unit 'ppb' is unknown' at position 0"}
+{"id":"N379","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'ohm': The unit 'ohm' is unknown' at position 0"}
+{"id":"N380","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Torr': The unit 'Torr' is unknown' at position 0"}
+{"id":"N381","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'torr': The unit 'torr' is unknown' at position 0"}
+{"id":"N382","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'psi': The unit 'psi' is unknown' at position 0"}
+{"id":"N383","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kpa': The unit 'kpa' is unknown' at position 0"}
+{"id":"N384","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'KPa': The unit 'KPa' is unknown' at position 0"}
+{"id":"N385","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Kpa': The unit 'Kpa' is unknown' at position 0"}
+{"id":"N386","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mosmol/kg': The unit 'mosmol' is unknown' at position 0"}
+{"id":"N387","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'CFU/mL': The unit 'CFU' is unknown' at position 0"}
+{"id":"N388","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'copies/mL': The unit 'copies' is unknown' at position 0"}
+{"id":"N389","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'log10{copies}/mL': The unit 'log' is unknown' at position 0"}
+{"id":"N390","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'gtt': The unit 'gtt' is unknown' at position 0"}
+{"id":"N391","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'gtt/min': The unit 'gtt' is unknown' at position 0"}
+{"id":"N392","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'tsp': The unit 'tsp' is unknown' at position 0"}
+{"id":"N393","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'tbsp': The unit 'tbsp' is unknown' at position 0"}
+{"id":"N394","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'Cal': The unit 'Cal' is unknown' at position 0"}
+{"id":"N395","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'kcals': The unit 'kcals' is unknown' at position 0"}
+{"id":"N396","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '[iIU]': The unit '[iIU]' is unknown' at position 0"}
+{"id":"N397","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mL/(kg.min': Unexpected Token Type 'NONE' looking for a close bracket' at position 10"}
+{"id":"N398","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg//dL': unexpected token looking for a symbol or a number' at position 3"}
+{"id":"N399","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg..dL': unexpected token looking for a symbol or a number' at position 3"}
+{"id":"N400","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg/': unexpected end of expression looking for a symbol or a number' at position 3"}
+{"id":"N401","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg.': unexpected end of expression looking for a symbol or a number' at position 3"}
+{"id":"N402","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '(mg': Unexpected Token Type 'NONE' looking for a close bracket' at position 3"}
+{"id":"N403","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg)': Unexpected ')': the unit was not parsed completely' at position 2"}
+{"id":"N404","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '{a}{b}': An annotation can't follow another annotation' at position 3"}
+{"id":"N405","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg{x': unterminated annotation"}
+{"id":"N406","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg}': unexpected character '}' at position 2"}
+{"id":"N407","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '{': unterminated annotation"}
+{"id":"N408","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg{x}{y}': An annotation can't follow another annotation' at position 5"}
+{"id":"N409","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"0.001","unit":"g","commensurable":null,"msg":""}
+{"id":"N410","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg{µ}': Annotation contains non-ascii characters"}
+{"id":"N411","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '[in_i': The unit '[in_i' is unknown' at position 0"}
+{"id":"N412","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'in_i]': ] without [' at position 0"}
+{"id":"N413","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '[[in_i]]': Nested [' at position 0"}
+{"id":"N414","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '2m': The unit '2m' is unknown' at position 0"}
+{"id":"N415","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '10m': The unit '10m' is unknown' at position 0"}
+{"id":"N416","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '1e3': The unit '1e' is unknown' at position 0"}
+{"id":"N417","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '1.5mg': The unit '5mg' is unknown' at position 2"}
+{"id":"N418","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '-1': A number can't have a sign (only an exponent can)' at position 0"}
+{"id":"N419","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit'm-': unexpected character '\u0000' at position 1: a + or - must be followed by at least one digit"}
+{"id":"N420","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'm.-2': A number can't have a sign (only an exponent can)' at position 2"}
+{"id":"N421","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '(/s)': unexpected token looking for a symbol or a number' at position 1"}
+{"id":"N422","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg/(.L)': unexpected token looking for a symbol or a number' at position 4"}
+{"id":"N423","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '%%': The unit '%%' is unknown' at position 0"}
+{"id":"N424","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit '% ': unexpected character ' ' at position 1"}
+{"id":"N425","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'NULL': The unit 'NULL' is unknown' at position 0"}
+{"id":"N426","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"ok","valid":null,"value":"1","unit":"","commensurable":null,"msg":""}
+{"id":"N427","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'mg{a}dL': Expected '/' or '.'' at position 5"}
+{"id":"N428","impl":"ucum-java@1.0.12 (essence 2.2)","op":"canonical","status":"rejected","valid":null,"value":null,"unit":null,"commensurable":null,"msg":"Error processing unit 'rd': The unit 'rd' is unknown' at position 0"}

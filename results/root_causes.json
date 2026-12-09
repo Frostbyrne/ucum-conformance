@@ -220,8 +220,7 @@
  },
  {
   "impl": "^fhirpathpy$",
-  "pattern": "^\\[R1",
-  "input": "500 'mg'|999 'mg'",
+  "pattern": "^\\[R1.*expected false, got true",
   "severity": "S1",
   "label": "hard-coded conversion table with integer rounding: 500 'mg' = 1 'g' is true, 1 'g' ~ 999 'mg' is true",
   "issue": "unfiled"

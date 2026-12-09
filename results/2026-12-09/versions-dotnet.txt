@@ -1,0 +1,49 @@
+.NET SDK:
+ Version:           11.0.100
+ Commit:            297acf930f
+ Workload version:  11.0.100-manifests.08e30c08
+ MSBuild version:   18.12.2-1.26529.118+297acf930
+
+Runtime Environment:
+ OS Name:     ubuntu
+ OS Version:  24.04
+ OS Platform: Linux
+ RID:         linux-x64
+ Base Path:   /usr/share/dotnet/sdk/11.0.100
+
+.NET workloads installed:
+There are no installed workloads to display.
+Configured to use workload sets when installing new manifests.
+No workload sets are installed. Run "dotnet workload restore" to install a workload set.
+
+Host:
+  Version:      11.0.0
+## fhir-metrics
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Project 'fhir-metrics-runner' has the following package references
+   [net10.0]: 
+   Top-level Package      Requested   Resolved
+   > Fhir.Metrics         1.4.2       1.4.2   
+
+## firely-fhirpath
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Project 'firely-fhirpath-runner' has the following package references
+   [net10.0]: 
+   Top-level Package      Requested   Resolved
+   > Hl7.Fhir.R4          6.10.0      6.10.0  
+
+   Transitive Package                                           Resolved
+   > Fhir.Metrics                                               1.4.2   
+   > Hl7.Fhir.Base                                              6.10.0  
+   > Hl7.Fhir.Conformance                                       6.10.0  
+   > Microsoft.Extensions.Caching.Abstractions                  10.0.9  
+   > Microsoft.Extensions.Caching.Memory                        10.0.9  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      10.0.9  
+   > Microsoft.Extensions.Logging.Abstractions                  10.0.9  
+   > Microsoft.Extensions.Options                               10.0.9  
+   > Microsoft.Extensions.Primitives                            10.0.9  
+   > Newtonsoft.Json                                            13.0.4  
+   > System.ComponentModel.Annotations                          5.0.0   
+

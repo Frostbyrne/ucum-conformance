@@ -1,0 +1,7 @@
+go version go1.26.5 linux/amd64
+ucumaudit/gorunners
+github.com/gofhir/ucum/v4 v4.5.4
+github.com/google/go-cmp v0.5.9
+github.com/iimos/ucum v0.0.4
+github.com/mattwiller/mu v0.3.0
+gotest.tools/v3 v3.5.2

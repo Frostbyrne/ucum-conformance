@@ -17,3 +17,6 @@ Layout:
 - `runners/` one runner per implementation, common JSONL protocol (`runners/README.md`)
 - `.github/workflows/run.yml` one job per toolchain, then scoring (`score.py`)
 - `results/` downloaded run artifacts, `SUMMARY.md`, `candidates.csv`
+
+Current results: [`results/SUMMARY.md`](results/SUMMARY.md) (scores, root causes by severity, runner caveats) and
+[`results/candidates.csv`](results/candidates.csv). Re-score locally with `python3 -I score.py results/2026-12-09 results`.
