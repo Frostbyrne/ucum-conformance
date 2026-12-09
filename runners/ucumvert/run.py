@@ -11,7 +11,24 @@ IMPL = f"ucumvert@{ucumvert.__version__}"
 
 
 def unit(code):
+    # NB: from_ucum returns a pint *Quantity* (documented), whose magnitude carries UCUM numeric factors
+    # ("g/(24.h)" -> 0.04166 g/h, "1000/uL" -> 1000 /uL). Never pass it as a bare unit.
     return ureg.from_ucum(code)
+
+
+def qty(value, code):
+    """value (decimal string) of the UCUM unit `code` as a pint Quantity, keeping from_ucum's magnitude."""
+    q = unit(code)
+    v = float(Decimal(value))
+    if q.magnitude == 1:
+        return ureg.Quantity(v, q.units)  # also valid for offset units (degC), where v * q would raise
+    return v * q
+
+
+def value_in(q, code):
+    """magnitude of Quantity q expressed in UCUM unit `code` (dividing out from_ucum's magnitude)."""
+    d = unit(code)
+    return q.to(d.units).magnitude / d.magnitude
 
 
 def run(c):
@@ -28,18 +45,16 @@ def run(c):
                 r["valid"] = False
                 r["msg"] = str(e).splitlines()[0][:300]
         elif op == "convert":
-            q = ureg.Quantity(float(Decimal(c["value"])), unit(c["from"]))
-            out = q.to(unit(c["to"]))
-            r["value"] = repr(float(out.magnitude))
+            r["value"] = repr(float(value_in(qty(c["value"], c["from"]), c["to"])))
         elif op == "canonical":
-            q = ureg.Quantity(1.0, unit(c["unit"])).to_base_units()
+            q = qty(c.get("value", "1"), c["unit"]).to_base_units()
             r["value"] = repr(float(q.magnitude))
             r["unit"] = str(q.units)  # pint base units (kg, not UCUM's g) -- compare by dimension+factor
         elif op == "commensurable":
             r["commensurable"] = unit(c["from"]).dimensionality == unit(c["to"]).dimensionality
         elif op == "compare":
-            a = ureg.Quantity(float(Decimal(c["value"])), unit(c["from"]))
-            b = ureg.Quantity(float(Decimal(c["value2"])), unit(c["to"])).to(a.units)
+            a = qty(c["value"], c["from"])
+            b = qty(c["value2"], c["to"]).to(a.units)
             x, y = a.magnitude, b.magnitude
             r["value"] = str({"=": x == y, "~": abs(x - y) <= 1e-9 * max(abs(x), abs(y)), "<": x < y, ">": x > y}[c["cmp"]]).lower()
         else:

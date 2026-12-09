@@ -42,7 +42,7 @@ foreach (var line in File.ReadLines(args[0]))
             {
                 expr = $"{Q(S("value"), S("from"))} {S("cmp")} {Q(S("value2"), S("to"))}";
                 var v = input.Select(expr).ToList();
-                r["value"] = v.Count == 0 ? "empty" : (v[0] is FhirBoolean fb ? (fb.Value == true ? "true" : "false") : v[0].ToString());
+                r["value"] = v.Count == 0 ? "empty" : (v[0] is FhirBoolean fb ? (fb.Value == true ? "true" : "false") : v[0].ToString()!.ToLowerInvariant());
                 break;
             }
             case "fhirpath":
@@ -63,6 +63,7 @@ foreach (var line in File.ReadLines(args[0]))
                 else if (v.Count > 1) { r["value"] = "multiple:" + v.Count; r["rtype"] = "other"; }
                 else if (v[0] is FhirBoolean fb) { r["value"] = fb.Value == true ? "true" : "false"; r["rtype"] = "boolean"; }
                 else if (v[0] is Hl7.Fhir.Model.Quantity qq) { r["value"] = qq.Value?.ToString(System.Globalization.CultureInfo.InvariantCulture); r["unit"] = qq.Code ?? qq.Unit; r["rtype"] = "quantity"; }
+                else if (v[0].GetType().Name.Contains("Boolean")) { r["value"] = v[0].ToString()!.ToLowerInvariant(); r["rtype"] = "boolean"; }  // FPBoolean (computed result)
                 else { r["value"] = v[0].GetType().Name + ":" + v[0].ToString(); r["rtype"] = "other"; }
                 break;
             }

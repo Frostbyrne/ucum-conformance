@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
 from fractions import Fraction
@@ -99,6 +100,12 @@ def convert_expect(value, s, d):
             e["ambiguous"], e["ambiguity"] = True, "special unit in algebra (UCUM 22.1): no defined semantics"
         if "grammar_extension" in k.get("flags", []):
             e["ambiguous"], e["ambiguity"] = True, "annotation after a number or ')' (grammar extension)"
+    if re.match(r"^\d+\.", s) and sa.get("kind") == "special" or re.match(r"^\d+\.", d) and da.get("kind") == "special":
+        e["ambiguous"], e["ambiguity"] = True, "numeric factor on a special unit (2.Cel): oracle reads it as the UCUM 22.4 scale; not settled"
+    if s != d and sa.get("kind") == "arbitrary" and da.get("kind") == "arbitrary" and \
+            {"[IU]", "[iU]"} & set(sa.get("arbitrary_atoms", [])) and {"[IU]", "[iU]"} & set(da.get("arbitrary_atoms", [])) and \
+            ("[IU]" in s) != ("[IU]" in d):
+        e["ambiguous"], e["ambiguity"] = True, "[IU] vs [iU]: essence defines [IU] := 1 [iU], UCUM 24 says arbitrary units never compare"
     if "%[slope]" in s or "%[slope]" in d:
         e["ambiguous"], e["ambiguity"] = True, "%[slope]: essence <function> says deg, definition text says rad"
     if s == "" or d == "":

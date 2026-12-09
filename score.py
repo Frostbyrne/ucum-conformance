@@ -92,7 +92,28 @@ def sig_digits(s):
     return max(1, len(digits))
 
 
-def num_verdict(got: Fraction, exp: Fraction, input_value: str | None):
+def round_sig(x: Fraction, n: int, mode) -> Decimal:
+    d = Decimal(x.numerator) / Decimal(x.denominator) if x.denominator != 1 else Decimal(x.numerator)
+    if d == 0:
+        return d
+    q = Decimal(1).scaleb(d.adjusted() - n + 1)
+    return d.quantize(q, rounding=mode)
+
+
+def is_correct_rounding(got_str: str, exp: Fraction) -> bool:
+    """True if got_str is the exact value correctly rounded to got_str's own number of significant digits."""
+    from decimal import ROUND_HALF_EVEN, ROUND_HALF_UP, localcontext
+    try:
+        g = Decimal(str(got_str).strip())
+    except InvalidOperation:
+        return False
+    n = sig_digits(got_str)
+    with localcontext() as c:
+        c.prec = 200
+        return any(round_sig(exp, n, m) == g for m in (ROUND_HALF_UP, ROUND_HALF_EVEN))
+
+
+def num_verdict(got: Fraction, exp: Fraction, input_value: str | None, got_str: str | None = None):
     """('pass'|'S4'|'S1', pattern, rel_error)"""
     if exp == 0:
         err = abs(got)
@@ -103,12 +124,10 @@ def num_verdict(got: Fraction, exp: Fraction, input_value: str | None):
         return "pass", "", rel
     if rel <= 1e-6:
         return "S4", "floating-point / precision (rel err <= 1e-6)", rel
-    if input_value is not None and exp != 0 and rel <= 1e-2:
-        k = sig_digits(input_value)
-        mag = math.floor(math.log10(abs(float(exp))))
-        half_ulp = Fraction(5, 1) * Fraction(10) ** (mag - k)
-        if abs(got - exp) <= half_ulp * Fraction(1000000001, 1000000000):
-            return "S4", f"rounded to the input's {k} significant figure(s)", rel
+    # a correctly rounded result (e.g. ucum-java's significant-figure propagation: 70 [in_i] -> 178 cm) is a
+    # precision issue only if the loss is small; beyond 1 % it is a silently wrong number
+    if got_str is not None and exp != 0 and rel <= 1e-2 and is_correct_rounding(got_str, exp):
+        return "S4", f"result correctly rounded to {sig_digits(got_str)} significant figure(s) (rel err <= 1 %)", rel
     return "S1", "", rel
 
 
@@ -213,7 +232,7 @@ def cls_convert(r, e, fhirpath_engine=False):
                 return "unconverted", None, "toQuantity(unit) returned the quantity unconverted", got
             return "fail", "S1", f"returned unit '{r['unit']}' with a non-equivalent value", got
         x = to_frac(e["value_exact"])
-        v, pat, rel = num_verdict(g, x, e.get("value"))
+        v, pat, rel = num_verdict(g, x, e.get("value"), r["value"])
         if v == "pass":
             return "pass", None, "", got
         if v == "S4":
@@ -221,8 +240,8 @@ def cls_convert(r, e, fhirpath_engine=False):
         sp = special_pair(e["from"], e["to"])
         if sp:
             return "fail", "S1", f"wrong special-unit conversion ({sp})", got
-        if rel <= 0.5 and sig_digits(e.get("value", "1")) <= 3 and r.get("value") and sig_digits(r["value"]) <= sig_digits(e.get("value", "1")):
-            return "fail", "S1", "result truncated to the input's significant figures (error > 1 %)", got
+        if rel <= 0.5 and is_correct_rounding(r["value"], x):
+            return "fail", "S1", "result rounded to too few significant figures (error > 1 %)", got
         return "fail", "S1", f"wrong conversion factor: {ratio_desc(g, x)}", got
     # not convertible
     if ok:
@@ -275,15 +294,17 @@ def cls_canonical(r, e):
             return "fail", "S1", f"wrong canonical dimension ({a['canonical_units']} vs {e['canonical_units']})", got
         g = g * a["factor"]
     x = to_frac(e["value_exact"])
-    v, pat, rel = num_verdict(g, x, e["value"])
+    # rounding check only meaningful when the value is reported directly in canonical units (factor 1)
+    gs = r["value"] if unit is None or U.analyse(unit).get("factor") == 1 else None
+    v, pat, rel = num_verdict(g, x, e["value"], gs)
     if v == "pass":
         return "pass", None, "", got
     if v == "S4":
         return "fail", "S4", pat, got
     if e.get("kind") == "special":
         return "fail", "S1", f"wrong canonical value for special unit ({e['unit']})", got
-    if sig_digits(r["value"]) <= max(sig_digits(e["value"]), 1) and rel < 0.5:
-        return "fail", "S1", "canonical value truncated to the input's significant figures (error > 1 %)", got
+    if gs is not None and rel < 0.5 and is_correct_rounding(gs, x):
+        return "fail", "S1", "canonical value rounded to too few significant figures (error > 1 %)", got
     return "fail", "S1", f"wrong canonical factor: {ratio_desc(g, x)}", got
 
 
@@ -314,7 +335,7 @@ def cls_fhirpath(r, e):
             if g is None:
                 return "fail", "S4", f"{tag} toQuantity returned a non-numeric quantity", got
             if gu == e["q_unit"]:
-                v, pat, rel = num_verdict(g, to_frac(e["q_value_exact"]), e["q_from"][0])
+                v, pat, rel = num_verdict(g, to_frac(e["q_value_exact"]), e["q_from"][0], r.get("value"))
                 if v == "pass":
                     return "pass", None, "", got
                 if v == "S4":
