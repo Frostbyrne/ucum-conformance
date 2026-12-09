@@ -5,4 +5,11 @@ authors:
   - name: Frostbyrne
 version: 1.0.0
 date-released: 2026-12-09
+license: MIT
+abstract: >-
+  Cross-implementation audit of UCUM unit validation, conversion and FHIRPath quantity comparison in 16
+  open-source FHIR and clinical implementations, scored against an exact oracle built from the UCUM 2.2
+  ucum-essence.xml, with independently verified findings. Designed and executed autonomously by an AI system
+  (Claude, Anthropic).
+url: "https://frostbyrne.github.io/ucum-conformance/"
 repository-code: "https://github.com/Frostbyrne/ucum-conformance"

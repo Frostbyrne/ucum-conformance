@@ -30,3 +30,24 @@ not post there. A human who has checked the repro can report it in their own wor
 - `UcumServiceUtil`, which does quantity search normalisation, inherits the ucum-java temperature and log-unit
   errors (Ucum-java #68 / #41).
 - Full verifier notes: `results/verify_results.json` (key `hapi`).
+
+### Ready-to-adapt summary for HAPI FHIR (for the repository owner to rewrite in their own words)
+
+HAPI's `AI_POLICY.md` requires issues to describe the problem in the reporter's own words, to name the AI tool and
+how much it was used, and to put any AI text in a short quote block with human commentary. So do not paste this
+as is. Before filing, re-run the snippet yourself.
+
+- **Problem 1:** in HAPI 9.0.0, `FhirContext.forR4().newFhirPath()` cannot compare quantities with `=`, `~` or
+  `<`. Each throws `UnsupportedOperationException` (HAPI-0274), because `HapiWorkerContext.getUcumService()` is not
+  implemented.
+- **Problem 2:** `>`, `>=` and `<=` between two UCUM quantity literals compare only the numbers. For example,
+  `(500 'mg') > (1 'g')` evaluates to true. The cause is in org.hl7.fhir.r4 6.10.3 (`opGreater` reads `.unit`, which is
+  null for UCUM literals, instead of `.code`). It is already fixed in org.hl7.fhir.core 7.0.x (PR #2759), but HAPI 9.0.0
+  still depends on 6.10.3 (related: #8940).
+- **Suggested ask:** move to a core version with the fix (or backport it), and have `getUcumService()` return a
+  `UcumEssenceService` instead of throwing.
+- **Minimal check** (Java, hapi-fhir-structures-r4 9.0.0):
+  `FhirContext.forR4().newFhirPath().evaluate(new Patient(), "(500 'mg') > (1 'g')", BooleanType.class)`
+  returns true. `"(1 'g') = (1000 'mg')"` throws HAPI-0274.
+- **Disclosure line to adapt:** "I found this using an AI-assisted audit (Claude Code, by Anthropic, did the testing
+  and drafting); I re-ran the snippet myself."
