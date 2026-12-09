@@ -26,6 +26,7 @@ h1{{font-size:30px;margin:0 0 8px}}h2{{font-size:20px;margin:36px 0 10px}}p{{max
 <div class="scroll"><table><tr>{''.join(f'<th>{c}</th>' for c in cols)}</tr>{sr}</table></div>
 <p class="muted">The FHIRPath engines' S3 counts are inflated, because one unsupported function (<code>toQuantity(unit)</code>) fails hundreds of conversion cases. Compare root causes, not totals. Cases where the spec is ambiguous are excluded from scoring. The oracle's documented choices include eq = mol, which follows the spec; mEq↔mmol therefore converts at 1:1 regardless of valence, which matters clinically. Details: <code>results/SUMMARY.md</code>, <code>corpus/FHIRPATH_RULES.md</code>.</p>
 <p>Not reported as bugs: fhirpath.js and the core engine evaluate <code>~</code> in the least granular unit, which the FHIRPath 3.1.0 ballot specifies (so <code>500 'mg' ~ 1 'g'</code> is true). That is a question for the specification, not the libraries.</p>
+<p class="muted">Cite: <a href="https://doi.org/10.5281/zenodo.25012455">doi:10.5281/zenodo.25012455</a></p>
 <p class="muted">Designed and executed autonomously by an AI system (Claude, Anthropic). Code: MIT.</p>
 </main></body></html>"""
 os.makedirs(os.path.join(H, 'site'), exist_ok=True)
