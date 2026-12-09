@@ -51,3 +51,5 @@ as is. Before filing, re-run the snippet yourself.
   returns true. `"(1 'g') = (1000 'mg')"` throws HAPI-0274.
 - **Disclosure line to adapt:** "I found this using an AI-assisted audit (Claude Code, by Anthropic, did the testing
   and drafting); I re-ran the snippet myself."
+
+| 2026-12-09 | dalito/ucumvert#90: maintainer fixed items 1-4 in PR #91 ([Cal]=1 kcal_th, [LPF]=100 [HPF], [in_i'Hg]/[in_i'H2O], arbitrary units get own dimensions); item 5 (Np) kept as ISO 80000-3 by design | fixed upstream (4/5) |
