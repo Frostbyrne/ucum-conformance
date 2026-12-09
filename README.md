@@ -1,5 +1,7 @@
 # ucum-conformance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012455.svg)](https://doi.org/10.5281/zenodo.25012455)
+
 A patient-safety audit of how open-source FHIR / clinical software handles UCUM units of
 measure: unit validation, unit conversion, quantity normalisation for search, and FHIRPath quantity comparison.
 Every implementation result is compared, case by case, with an independent exact-arithmetic oracle built directly
