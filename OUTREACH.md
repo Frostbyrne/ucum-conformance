@@ -15,7 +15,7 @@ as the FHIRPath 3.1.0 ballot specifies. Issues another report already covers (Uc
 | Fhir.Metrics | https://github.com/FirelyTeam/Fhir.Metrics/issues/52 |
 | fhirpath-py | https://github.com/beda-software/fhirpath-py/issues/122 |
 | ucum-lhc (also covers fhirpath.js) | https://github.com/LHNCBC/ucum-lhc/issues/63 |
-| ucumvert | https://github.com/dalito/ucumvert/issues/90 |
+| ucumvert | https://github.com/dalito/ucumvert/issues/90 (**FIXED** 2026-12-09 in #91 for items 1-4; Np kept on ISO 80000-3 deliberately, documented) |
 
 ## Not filed: needs a human (HAPI FHIR)
 
