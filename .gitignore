@@ -10,3 +10,4 @@ __pycache__/
 corpus/.*.tmp
 # internal scouting notes (prior-art / crowding map) stay local
 scout/
+drafts/
