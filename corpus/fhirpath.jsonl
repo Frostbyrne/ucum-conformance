@@ -1,0 +1,535 @@
+{"id": "FP001", "op": "fhirpath", "expr": "(1 'g') = (1000 'mg')"}
+{"id": "FP002", "op": "fhirpath", "expr": "Observation.value = 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP003", "op": "fhirpath", "expr": "Observation.value = 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP004", "op": "fhirpath", "expr": "(1 'g') ~ (1000 'mg')"}
+{"id": "FP005", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP006", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP007", "op": "fhirpath", "expr": "(1 'g') < (1000 'mg')"}
+{"id": "FP008", "op": "fhirpath", "expr": "Observation.value < 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP009", "op": "fhirpath", "expr": "Observation.value < 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP010", "op": "fhirpath", "expr": "(1 'g') > (1000 'mg')"}
+{"id": "FP011", "op": "fhirpath", "expr": "Observation.value > 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP012", "op": "fhirpath", "expr": "Observation.value > 1000 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP013", "op": "fhirpath", "expr": "(0.5 'g') = (500 'mg')"}
+{"id": "FP014", "op": "fhirpath", "expr": "Observation.value = 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP015", "op": "fhirpath", "expr": "Observation.value = 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP016", "op": "fhirpath", "expr": "(0.5 'g') ~ (500 'mg')"}
+{"id": "FP017", "op": "fhirpath", "expr": "Observation.value ~ 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP018", "op": "fhirpath", "expr": "Observation.value ~ 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP019", "op": "fhirpath", "expr": "(0.5 'g') < (500 'mg')"}
+{"id": "FP020", "op": "fhirpath", "expr": "Observation.value < 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP021", "op": "fhirpath", "expr": "Observation.value < 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP022", "op": "fhirpath", "expr": "(0.5 'g') > (500 'mg')"}
+{"id": "FP023", "op": "fhirpath", "expr": "Observation.value > 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP024", "op": "fhirpath", "expr": "Observation.value > 500 'mg'", "obs_value": "0.5", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP025", "op": "fhirpath", "expr": "(1 'L') = (1000 'mL')"}
+{"id": "FP026", "op": "fhirpath", "expr": "Observation.value = 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP027", "op": "fhirpath", "expr": "Observation.value = 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP028", "op": "fhirpath", "expr": "(1 'L') ~ (1000 'mL')"}
+{"id": "FP029", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP030", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP031", "op": "fhirpath", "expr": "(1 'L') < (1000 'mL')"}
+{"id": "FP032", "op": "fhirpath", "expr": "Observation.value < 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP033", "op": "fhirpath", "expr": "Observation.value < 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP034", "op": "fhirpath", "expr": "(1 'L') > (1000 'mL')"}
+{"id": "FP035", "op": "fhirpath", "expr": "Observation.value > 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP036", "op": "fhirpath", "expr": "Observation.value > 1000 'mL'", "obs_value": "1", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP037", "op": "fhirpath", "expr": "(1 'mmol/L') = (1000 'umol/L')"}
+{"id": "FP038", "op": "fhirpath", "expr": "Observation.value = 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "FP039", "op": "fhirpath", "expr": "Observation.value = 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP040", "op": "fhirpath", "expr": "(1 'mmol/L') ~ (1000 'umol/L')"}
+{"id": "FP041", "op": "fhirpath", "expr": "Observation.value ~ 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "FP042", "op": "fhirpath", "expr": "Observation.value ~ 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP043", "op": "fhirpath", "expr": "(1 'mmol/L') < (1000 'umol/L')"}
+{"id": "FP044", "op": "fhirpath", "expr": "Observation.value < 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "FP045", "op": "fhirpath", "expr": "Observation.value < 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP046", "op": "fhirpath", "expr": "(1 'mmol/L') > (1000 'umol/L')"}
+{"id": "FP047", "op": "fhirpath", "expr": "Observation.value > 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "FP048", "op": "fhirpath", "expr": "Observation.value > 1000 'umol/L'", "obs_value": "1", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP049", "op": "fhirpath", "expr": "(100 'mg/dL') = (1 'g/L')"}
+{"id": "FP050", "op": "fhirpath", "expr": "Observation.value = 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP051", "op": "fhirpath", "expr": "Observation.value = 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP052", "op": "fhirpath", "expr": "(100 'mg/dL') ~ (1 'g/L')"}
+{"id": "FP053", "op": "fhirpath", "expr": "Observation.value ~ 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP054", "op": "fhirpath", "expr": "Observation.value ~ 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP055", "op": "fhirpath", "expr": "(100 'mg/dL') < (1 'g/L')"}
+{"id": "FP056", "op": "fhirpath", "expr": "Observation.value < 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP057", "op": "fhirpath", "expr": "Observation.value < 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP058", "op": "fhirpath", "expr": "(100 'mg/dL') > (1 'g/L')"}
+{"id": "FP059", "op": "fhirpath", "expr": "Observation.value > 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP060", "op": "fhirpath", "expr": "Observation.value > 1 'g/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP061", "op": "fhirpath", "expr": "(1 'kg') = (1000 'g')"}
+{"id": "FP062", "op": "fhirpath", "expr": "Observation.value = 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "FP063", "op": "fhirpath", "expr": "Observation.value = 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP064", "op": "fhirpath", "expr": "(1 'kg') ~ (1000 'g')"}
+{"id": "FP065", "op": "fhirpath", "expr": "Observation.value ~ 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "FP066", "op": "fhirpath", "expr": "Observation.value ~ 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP067", "op": "fhirpath", "expr": "(1 'kg') < (1000 'g')"}
+{"id": "FP068", "op": "fhirpath", "expr": "Observation.value < 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "FP069", "op": "fhirpath", "expr": "Observation.value < 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP070", "op": "fhirpath", "expr": "(1 'kg') > (1000 'g')"}
+{"id": "FP071", "op": "fhirpath", "expr": "Observation.value > 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "FP072", "op": "fhirpath", "expr": "Observation.value > 1000 'g'", "obs_value": "1", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP073", "op": "fhirpath", "expr": "(37 'Cel') = (98.6 '[degF]')"}
+{"id": "FP074", "op": "fhirpath", "expr": "Observation.value = 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP075", "op": "fhirpath", "expr": "Observation.value = 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP076", "op": "fhirpath", "expr": "(37 'Cel') ~ (98.6 '[degF]')"}
+{"id": "FP077", "op": "fhirpath", "expr": "Observation.value ~ 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP078", "op": "fhirpath", "expr": "Observation.value ~ 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP079", "op": "fhirpath", "expr": "(37 'Cel') < (98.6 '[degF]')"}
+{"id": "FP080", "op": "fhirpath", "expr": "Observation.value < 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP081", "op": "fhirpath", "expr": "Observation.value < 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP082", "op": "fhirpath", "expr": "(37 'Cel') > (98.6 '[degF]')"}
+{"id": "FP083", "op": "fhirpath", "expr": "Observation.value > 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP084", "op": "fhirpath", "expr": "Observation.value > 98.6 '[degF]'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP085", "op": "fhirpath", "expr": "(37 'Cel') = (310.15 'K')"}
+{"id": "FP086", "op": "fhirpath", "expr": "Observation.value = 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP087", "op": "fhirpath", "expr": "Observation.value = 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP088", "op": "fhirpath", "expr": "(37 'Cel') ~ (310.15 'K')"}
+{"id": "FP089", "op": "fhirpath", "expr": "Observation.value ~ 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP090", "op": "fhirpath", "expr": "Observation.value ~ 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP091", "op": "fhirpath", "expr": "(37 'Cel') < (310.15 'K')"}
+{"id": "FP092", "op": "fhirpath", "expr": "Observation.value < 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP093", "op": "fhirpath", "expr": "Observation.value < 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP094", "op": "fhirpath", "expr": "(37 'Cel') > (310.15 'K')"}
+{"id": "FP095", "op": "fhirpath", "expr": "Observation.value > 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP096", "op": "fhirpath", "expr": "Observation.value > 310.15 'K'", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP097", "op": "fhirpath", "expr": "(120 'mm[Hg]') = (15.99864 'kPa')"}
+{"id": "FP098", "op": "fhirpath", "expr": "Observation.value = 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP099", "op": "fhirpath", "expr": "Observation.value = 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP100", "op": "fhirpath", "expr": "(120 'mm[Hg]') ~ (15.99864 'kPa')"}
+{"id": "FP101", "op": "fhirpath", "expr": "Observation.value ~ 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP102", "op": "fhirpath", "expr": "Observation.value ~ 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP103", "op": "fhirpath", "expr": "(120 'mm[Hg]') < (15.99864 'kPa')"}
+{"id": "FP104", "op": "fhirpath", "expr": "Observation.value < 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP105", "op": "fhirpath", "expr": "Observation.value < 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP106", "op": "fhirpath", "expr": "(120 'mm[Hg]') > (15.99864 'kPa')"}
+{"id": "FP107", "op": "fhirpath", "expr": "Observation.value > 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP108", "op": "fhirpath", "expr": "Observation.value > 15.99864 'kPa'", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP109", "op": "fhirpath", "expr": "(4.5 '10*3/uL') = (4.5 '10*9/L')"}
+{"id": "FP110", "op": "fhirpath", "expr": "Observation.value = 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP111", "op": "fhirpath", "expr": "Observation.value = 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP112", "op": "fhirpath", "expr": "(4.5 '10*3/uL') ~ (4.5 '10*9/L')"}
+{"id": "FP113", "op": "fhirpath", "expr": "Observation.value ~ 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP114", "op": "fhirpath", "expr": "Observation.value ~ 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP115", "op": "fhirpath", "expr": "(4.5 '10*3/uL') < (4.5 '10*9/L')"}
+{"id": "FP116", "op": "fhirpath", "expr": "Observation.value < 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP117", "op": "fhirpath", "expr": "Observation.value < 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP118", "op": "fhirpath", "expr": "(4.5 '10*3/uL') > (4.5 '10*9/L')"}
+{"id": "FP119", "op": "fhirpath", "expr": "Observation.value > 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP120", "op": "fhirpath", "expr": "Observation.value > 4.5 '10*9/L'", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP121", "op": "fhirpath", "expr": "(6.5 '%') = (0.065 '1')"}
+{"id": "FP122", "op": "fhirpath", "expr": "Observation.value = 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP123", "op": "fhirpath", "expr": "Observation.value = 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP124", "op": "fhirpath", "expr": "(6.5 '%') ~ (0.065 '1')"}
+{"id": "FP125", "op": "fhirpath", "expr": "Observation.value ~ 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP126", "op": "fhirpath", "expr": "Observation.value ~ 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP127", "op": "fhirpath", "expr": "(6.5 '%') < (0.065 '1')"}
+{"id": "FP128", "op": "fhirpath", "expr": "Observation.value < 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP129", "op": "fhirpath", "expr": "Observation.value < 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP130", "op": "fhirpath", "expr": "(6.5 '%') > (0.065 '1')"}
+{"id": "FP131", "op": "fhirpath", "expr": "Observation.value > 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP132", "op": "fhirpath", "expr": "Observation.value > 0.065 '1'", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP133", "op": "fhirpath", "expr": "(1 'h') = (60 'min')"}
+{"id": "FP134", "op": "fhirpath", "expr": "Observation.value = 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "FP135", "op": "fhirpath", "expr": "Observation.value = 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP136", "op": "fhirpath", "expr": "(1 'h') ~ (60 'min')"}
+{"id": "FP137", "op": "fhirpath", "expr": "Observation.value ~ 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "FP138", "op": "fhirpath", "expr": "Observation.value ~ 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP139", "op": "fhirpath", "expr": "(1 'h') < (60 'min')"}
+{"id": "FP140", "op": "fhirpath", "expr": "Observation.value < 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "FP141", "op": "fhirpath", "expr": "Observation.value < 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP142", "op": "fhirpath", "expr": "(1 'h') > (60 'min')"}
+{"id": "FP143", "op": "fhirpath", "expr": "Observation.value > 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "FP144", "op": "fhirpath", "expr": "Observation.value > 60 'min'", "obs_value": "1", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP145", "op": "fhirpath", "expr": "(1 '[lb_av]') = (0.45359237 'kg')"}
+{"id": "FP146", "op": "fhirpath", "expr": "Observation.value = 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "FP147", "op": "fhirpath", "expr": "Observation.value = 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP148", "op": "fhirpath", "expr": "(1 '[lb_av]') ~ (0.45359237 'kg')"}
+{"id": "FP149", "op": "fhirpath", "expr": "Observation.value ~ 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "FP150", "op": "fhirpath", "expr": "Observation.value ~ 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP151", "op": "fhirpath", "expr": "(1 '[lb_av]') < (0.45359237 'kg')"}
+{"id": "FP152", "op": "fhirpath", "expr": "Observation.value < 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "FP153", "op": "fhirpath", "expr": "Observation.value < 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP154", "op": "fhirpath", "expr": "(1 '[lb_av]') > (0.45359237 'kg')"}
+{"id": "FP155", "op": "fhirpath", "expr": "Observation.value > 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "FP156", "op": "fhirpath", "expr": "Observation.value > 0.45359237 'kg'", "obs_value": "1", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP157", "op": "fhirpath", "expr": "(70 '[in_i]') = (177.8 'cm')"}
+{"id": "FP158", "op": "fhirpath", "expr": "Observation.value = 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "FP159", "op": "fhirpath", "expr": "Observation.value = 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP160", "op": "fhirpath", "expr": "(70 '[in_i]') ~ (177.8 'cm')"}
+{"id": "FP161", "op": "fhirpath", "expr": "Observation.value ~ 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "FP162", "op": "fhirpath", "expr": "Observation.value ~ 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP163", "op": "fhirpath", "expr": "(70 '[in_i]') < (177.8 'cm')"}
+{"id": "FP164", "op": "fhirpath", "expr": "Observation.value < 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "FP165", "op": "fhirpath", "expr": "Observation.value < 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP166", "op": "fhirpath", "expr": "(70 '[in_i]') > (177.8 'cm')"}
+{"id": "FP167", "op": "fhirpath", "expr": "Observation.value > 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "FP168", "op": "fhirpath", "expr": "Observation.value > 177.8 'cm'", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP169", "op": "fhirpath", "expr": "(140 'meq/L') = (140 'mmol/L')"}
+{"id": "FP170", "op": "fhirpath", "expr": "Observation.value = 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "FP171", "op": "fhirpath", "expr": "Observation.value = 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP172", "op": "fhirpath", "expr": "(140 'meq/L') ~ (140 'mmol/L')"}
+{"id": "FP173", "op": "fhirpath", "expr": "Observation.value ~ 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "FP174", "op": "fhirpath", "expr": "Observation.value ~ 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP175", "op": "fhirpath", "expr": "(140 'meq/L') < (140 'mmol/L')"}
+{"id": "FP176", "op": "fhirpath", "expr": "Observation.value < 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "FP177", "op": "fhirpath", "expr": "Observation.value < 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP178", "op": "fhirpath", "expr": "(140 'meq/L') > (140 'mmol/L')"}
+{"id": "FP179", "op": "fhirpath", "expr": "Observation.value > 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "FP180", "op": "fhirpath", "expr": "Observation.value > 140 'mmol/L'", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP181", "op": "fhirpath", "expr": "(1 'a') = (365.25 'd')"}
+{"id": "FP182", "op": "fhirpath", "expr": "Observation.value = 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org", "obs_code": "a"}
+{"id": "FP183", "op": "fhirpath", "expr": "Observation.value = 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP184", "op": "fhirpath", "expr": "(1 'a') ~ (365.25 'd')"}
+{"id": "FP185", "op": "fhirpath", "expr": "Observation.value ~ 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org", "obs_code": "a"}
+{"id": "FP186", "op": "fhirpath", "expr": "Observation.value ~ 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP187", "op": "fhirpath", "expr": "(1 'a') < (365.25 'd')"}
+{"id": "FP188", "op": "fhirpath", "expr": "Observation.value < 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org", "obs_code": "a"}
+{"id": "FP189", "op": "fhirpath", "expr": "Observation.value < 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP190", "op": "fhirpath", "expr": "(1 'a') > (365.25 'd')"}
+{"id": "FP191", "op": "fhirpath", "expr": "Observation.value > 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org", "obs_code": "a"}
+{"id": "FP192", "op": "fhirpath", "expr": "Observation.value > 365.25 'd'", "obs_value": "1", "obs_unit": "a", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP193", "op": "fhirpath", "expr": "(2000 'kcal') = (8368 'kJ')"}
+{"id": "FP194", "op": "fhirpath", "expr": "Observation.value = 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org", "obs_code": "kcal"}
+{"id": "FP195", "op": "fhirpath", "expr": "Observation.value = 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP196", "op": "fhirpath", "expr": "(2000 'kcal') ~ (8368 'kJ')"}
+{"id": "FP197", "op": "fhirpath", "expr": "Observation.value ~ 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org", "obs_code": "kcal"}
+{"id": "FP198", "op": "fhirpath", "expr": "Observation.value ~ 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP199", "op": "fhirpath", "expr": "(2000 'kcal') < (8368 'kJ')"}
+{"id": "FP200", "op": "fhirpath", "expr": "Observation.value < 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org", "obs_code": "kcal"}
+{"id": "FP201", "op": "fhirpath", "expr": "Observation.value < 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP202", "op": "fhirpath", "expr": "(2000 'kcal') > (8368 'kJ')"}
+{"id": "FP203", "op": "fhirpath", "expr": "Observation.value > 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org", "obs_code": "kcal"}
+{"id": "FP204", "op": "fhirpath", "expr": "Observation.value > 8368 'kJ'", "obs_value": "2000", "obs_unit": "kcal", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP205", "op": "fhirpath", "expr": "(500 'mg') = (1 'g')"}
+{"id": "FP206", "op": "fhirpath", "expr": "Observation.value = 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP207", "op": "fhirpath", "expr": "Observation.value = 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP208", "op": "fhirpath", "expr": "(500 'mg') ~ (1 'g')"}
+{"id": "FP209", "op": "fhirpath", "expr": "Observation.value ~ 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP210", "op": "fhirpath", "expr": "Observation.value ~ 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP211", "op": "fhirpath", "expr": "(500 'mg') < (1 'g')"}
+{"id": "FP212", "op": "fhirpath", "expr": "Observation.value < 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP213", "op": "fhirpath", "expr": "Observation.value < 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP214", "op": "fhirpath", "expr": "(500 'mg') > (1 'g')"}
+{"id": "FP215", "op": "fhirpath", "expr": "Observation.value > 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP216", "op": "fhirpath", "expr": "Observation.value > 1 'g'", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP217", "op": "fhirpath", "expr": "(1 'g') = (999 'mg')"}
+{"id": "FP218", "op": "fhirpath", "expr": "Observation.value = 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP219", "op": "fhirpath", "expr": "Observation.value = 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP220", "op": "fhirpath", "expr": "(1 'g') ~ (999 'mg')"}
+{"id": "FP221", "op": "fhirpath", "expr": "Observation.value ~ 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP222", "op": "fhirpath", "expr": "Observation.value ~ 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP223", "op": "fhirpath", "expr": "(1 'g') < (999 'mg')"}
+{"id": "FP224", "op": "fhirpath", "expr": "Observation.value < 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP225", "op": "fhirpath", "expr": "Observation.value < 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP226", "op": "fhirpath", "expr": "(1 'g') > (999 'mg')"}
+{"id": "FP227", "op": "fhirpath", "expr": "Observation.value > 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP228", "op": "fhirpath", "expr": "Observation.value > 999 'mg'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP229", "op": "fhirpath", "expr": "(0.9 'L') = (1000 'mL')"}
+{"id": "FP230", "op": "fhirpath", "expr": "Observation.value = 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP231", "op": "fhirpath", "expr": "Observation.value = 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP232", "op": "fhirpath", "expr": "(0.9 'L') ~ (1000 'mL')"}
+{"id": "FP233", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP234", "op": "fhirpath", "expr": "Observation.value ~ 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP235", "op": "fhirpath", "expr": "(0.9 'L') < (1000 'mL')"}
+{"id": "FP236", "op": "fhirpath", "expr": "Observation.value < 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP237", "op": "fhirpath", "expr": "Observation.value < 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP238", "op": "fhirpath", "expr": "(0.9 'L') > (1000 'mL')"}
+{"id": "FP239", "op": "fhirpath", "expr": "Observation.value > 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org", "obs_code": "L"}
+{"id": "FP240", "op": "fhirpath", "expr": "Observation.value > 1000 'mL'", "obs_value": "0.9", "obs_unit": "L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP241", "op": "fhirpath", "expr": "(37.5 'Cel') = (99 '[degF]')"}
+{"id": "FP242", "op": "fhirpath", "expr": "Observation.value = 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP243", "op": "fhirpath", "expr": "Observation.value = 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP244", "op": "fhirpath", "expr": "(37.5 'Cel') ~ (99 '[degF]')"}
+{"id": "FP245", "op": "fhirpath", "expr": "Observation.value ~ 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP246", "op": "fhirpath", "expr": "Observation.value ~ 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP247", "op": "fhirpath", "expr": "(37.5 'Cel') < (99 '[degF]')"}
+{"id": "FP248", "op": "fhirpath", "expr": "Observation.value < 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP249", "op": "fhirpath", "expr": "Observation.value < 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP250", "op": "fhirpath", "expr": "(37.5 'Cel') > (99 '[degF]')"}
+{"id": "FP251", "op": "fhirpath", "expr": "Observation.value > 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP252", "op": "fhirpath", "expr": "Observation.value > 99 '[degF]'", "obs_value": "37.5", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP253", "op": "fhirpath", "expr": "(101 '[degF]') = (38 'Cel')"}
+{"id": "FP254", "op": "fhirpath", "expr": "Observation.value = 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP255", "op": "fhirpath", "expr": "Observation.value = 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP256", "op": "fhirpath", "expr": "(101 '[degF]') ~ (38 'Cel')"}
+{"id": "FP257", "op": "fhirpath", "expr": "Observation.value ~ 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP258", "op": "fhirpath", "expr": "Observation.value ~ 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP259", "op": "fhirpath", "expr": "(101 '[degF]') < (38 'Cel')"}
+{"id": "FP260", "op": "fhirpath", "expr": "Observation.value < 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP261", "op": "fhirpath", "expr": "Observation.value < 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP262", "op": "fhirpath", "expr": "(101 '[degF]') > (38 'Cel')"}
+{"id": "FP263", "op": "fhirpath", "expr": "Observation.value > 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP264", "op": "fhirpath", "expr": "Observation.value > 38 'Cel'", "obs_value": "101", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP265", "op": "fhirpath", "expr": "(140 'mm[Hg]') = (18 'kPa')"}
+{"id": "FP266", "op": "fhirpath", "expr": "Observation.value = 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP267", "op": "fhirpath", "expr": "Observation.value = 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP268", "op": "fhirpath", "expr": "(140 'mm[Hg]') ~ (18 'kPa')"}
+{"id": "FP269", "op": "fhirpath", "expr": "Observation.value ~ 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP270", "op": "fhirpath", "expr": "Observation.value ~ 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP271", "op": "fhirpath", "expr": "(140 'mm[Hg]') < (18 'kPa')"}
+{"id": "FP272", "op": "fhirpath", "expr": "Observation.value < 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP273", "op": "fhirpath", "expr": "Observation.value < 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP274", "op": "fhirpath", "expr": "(140 'mm[Hg]') > (18 'kPa')"}
+{"id": "FP275", "op": "fhirpath", "expr": "Observation.value > 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "FP276", "op": "fhirpath", "expr": "Observation.value > 18 'kPa'", "obs_value": "140", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP277", "op": "fhirpath", "expr": "(4 '10*3/uL') = (4500 '/uL')"}
+{"id": "FP278", "op": "fhirpath", "expr": "Observation.value = 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP279", "op": "fhirpath", "expr": "Observation.value = 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP280", "op": "fhirpath", "expr": "(4 '10*3/uL') ~ (4500 '/uL')"}
+{"id": "FP281", "op": "fhirpath", "expr": "Observation.value ~ 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP282", "op": "fhirpath", "expr": "Observation.value ~ 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP283", "op": "fhirpath", "expr": "(4 '10*3/uL') < (4500 '/uL')"}
+{"id": "FP284", "op": "fhirpath", "expr": "Observation.value < 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP285", "op": "fhirpath", "expr": "Observation.value < 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP286", "op": "fhirpath", "expr": "(4 '10*3/uL') > (4500 '/uL')"}
+{"id": "FP287", "op": "fhirpath", "expr": "Observation.value > 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "FP288", "op": "fhirpath", "expr": "Observation.value > 4500 '/uL'", "obs_value": "4", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP289", "op": "fhirpath", "expr": "(1 'Cel') = (1 'K')"}
+{"id": "FP290", "op": "fhirpath", "expr": "Observation.value = 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP291", "op": "fhirpath", "expr": "Observation.value = 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP292", "op": "fhirpath", "expr": "(1 'Cel') ~ (1 'K')"}
+{"id": "FP293", "op": "fhirpath", "expr": "Observation.value ~ 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP294", "op": "fhirpath", "expr": "Observation.value ~ 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP295", "op": "fhirpath", "expr": "(1 'Cel') < (1 'K')"}
+{"id": "FP296", "op": "fhirpath", "expr": "Observation.value < 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP297", "op": "fhirpath", "expr": "Observation.value < 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP298", "op": "fhirpath", "expr": "(1 'Cel') > (1 'K')"}
+{"id": "FP299", "op": "fhirpath", "expr": "Observation.value > 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "FP300", "op": "fhirpath", "expr": "Observation.value > 1 'K'", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP301", "op": "fhirpath", "expr": "(50 '[degF]') = (10 'Cel')"}
+{"id": "FP302", "op": "fhirpath", "expr": "Observation.value = 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP303", "op": "fhirpath", "expr": "Observation.value = 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP304", "op": "fhirpath", "expr": "(50 '[degF]') ~ (10 'Cel')"}
+{"id": "FP305", "op": "fhirpath", "expr": "Observation.value ~ 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP306", "op": "fhirpath", "expr": "Observation.value ~ 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP307", "op": "fhirpath", "expr": "(50 '[degF]') < (10 'Cel')"}
+{"id": "FP308", "op": "fhirpath", "expr": "Observation.value < 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP309", "op": "fhirpath", "expr": "Observation.value < 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP310", "op": "fhirpath", "expr": "(50 '[degF]') > (10 'Cel')"}
+{"id": "FP311", "op": "fhirpath", "expr": "Observation.value > 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "FP312", "op": "fhirpath", "expr": "Observation.value > 10 'Cel'", "obs_value": "50", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP313", "op": "fhirpath", "expr": "(1 'g') = (1 'mL')"}
+{"id": "FP314", "op": "fhirpath", "expr": "Observation.value = 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP315", "op": "fhirpath", "expr": "Observation.value = 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP316", "op": "fhirpath", "expr": "(1 'g') ~ (1 'mL')"}
+{"id": "FP317", "op": "fhirpath", "expr": "Observation.value ~ 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP318", "op": "fhirpath", "expr": "Observation.value ~ 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP319", "op": "fhirpath", "expr": "(1 'g') < (1 'mL')"}
+{"id": "FP320", "op": "fhirpath", "expr": "Observation.value < 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP321", "op": "fhirpath", "expr": "Observation.value < 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP322", "op": "fhirpath", "expr": "(1 'g') > (1 'mL')"}
+{"id": "FP323", "op": "fhirpath", "expr": "Observation.value > 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "FP324", "op": "fhirpath", "expr": "Observation.value > 1 'mL'", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP325", "op": "fhirpath", "expr": "(100 'mg/dL') = (5.5 'mmol/L')"}
+{"id": "FP326", "op": "fhirpath", "expr": "Observation.value = 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP327", "op": "fhirpath", "expr": "Observation.value = 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP328", "op": "fhirpath", "expr": "(100 'mg/dL') ~ (5.5 'mmol/L')"}
+{"id": "FP329", "op": "fhirpath", "expr": "Observation.value ~ 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP330", "op": "fhirpath", "expr": "Observation.value ~ 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP331", "op": "fhirpath", "expr": "(100 'mg/dL') < (5.5 'mmol/L')"}
+{"id": "FP332", "op": "fhirpath", "expr": "Observation.value < 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP333", "op": "fhirpath", "expr": "Observation.value < 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP334", "op": "fhirpath", "expr": "(100 'mg/dL') > (5.5 'mmol/L')"}
+{"id": "FP335", "op": "fhirpath", "expr": "Observation.value > 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "FP336", "op": "fhirpath", "expr": "Observation.value > 5.5 'mmol/L'", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP337", "op": "fhirpath", "expr": "(10 '[IU]') = (10 'U')"}
+{"id": "FP338", "op": "fhirpath", "expr": "Observation.value = 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "FP339", "op": "fhirpath", "expr": "Observation.value = 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP340", "op": "fhirpath", "expr": "(10 '[IU]') ~ (10 'U')"}
+{"id": "FP341", "op": "fhirpath", "expr": "Observation.value ~ 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "FP342", "op": "fhirpath", "expr": "Observation.value ~ 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP343", "op": "fhirpath", "expr": "(10 '[IU]') < (10 'U')"}
+{"id": "FP344", "op": "fhirpath", "expr": "Observation.value < 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "FP345", "op": "fhirpath", "expr": "Observation.value < 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP346", "op": "fhirpath", "expr": "(10 '[IU]') > (10 'U')"}
+{"id": "FP347", "op": "fhirpath", "expr": "Observation.value > 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "FP348", "op": "fhirpath", "expr": "Observation.value > 10 'U'", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP349", "op": "fhirpath", "expr": "(1 '%') = (1 'mg/dL')"}
+{"id": "FP350", "op": "fhirpath", "expr": "Observation.value = 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP351", "op": "fhirpath", "expr": "Observation.value = 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP352", "op": "fhirpath", "expr": "(1 '%') ~ (1 'mg/dL')"}
+{"id": "FP353", "op": "fhirpath", "expr": "Observation.value ~ 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP354", "op": "fhirpath", "expr": "Observation.value ~ 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP355", "op": "fhirpath", "expr": "(1 '%') < (1 'mg/dL')"}
+{"id": "FP356", "op": "fhirpath", "expr": "Observation.value < 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP357", "op": "fhirpath", "expr": "Observation.value < 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP358", "op": "fhirpath", "expr": "(1 '%') > (1 'mg/dL')"}
+{"id": "FP359", "op": "fhirpath", "expr": "Observation.value > 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "FP360", "op": "fhirpath", "expr": "Observation.value > 1 'mg/dL'", "obs_value": "1", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP361", "op": "fhirpath", "expr": "(1 'U/L') = (1 'u/L')"}
+{"id": "FP362", "op": "fhirpath", "expr": "Observation.value = 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "U/L"}
+{"id": "FP363", "op": "fhirpath", "expr": "Observation.value = 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP364", "op": "fhirpath", "expr": "(1 'U/L') ~ (1 'u/L')"}
+{"id": "FP365", "op": "fhirpath", "expr": "Observation.value ~ 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "U/L"}
+{"id": "FP366", "op": "fhirpath", "expr": "Observation.value ~ 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP367", "op": "fhirpath", "expr": "(1 'U/L') < (1 'u/L')"}
+{"id": "FP368", "op": "fhirpath", "expr": "Observation.value < 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "U/L"}
+{"id": "FP369", "op": "fhirpath", "expr": "Observation.value < 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP370", "op": "fhirpath", "expr": "(1 'U/L') > (1 'u/L')"}
+{"id": "FP371", "op": "fhirpath", "expr": "Observation.value > 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "U/L"}
+{"id": "FP372", "op": "fhirpath", "expr": "Observation.value > 1 'u/L'", "obs_value": "1", "obs_unit": "U/L", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP373", "op": "fhirpath", "expr": "(1 '[IU]/mL') = (1000 '[IU]/L')"}
+{"id": "FP374", "op": "fhirpath", "expr": "Observation.value = 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]/mL"}
+{"id": "FP375", "op": "fhirpath", "expr": "Observation.value = 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP376", "op": "fhirpath", "expr": "(1 '[IU]/mL') ~ (1000 '[IU]/L')"}
+{"id": "FP377", "op": "fhirpath", "expr": "Observation.value ~ 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]/mL"}
+{"id": "FP378", "op": "fhirpath", "expr": "Observation.value ~ 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP379", "op": "fhirpath", "expr": "(1 '[IU]/mL') < (1000 '[IU]/L')"}
+{"id": "FP380", "op": "fhirpath", "expr": "Observation.value < 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]/mL"}
+{"id": "FP381", "op": "fhirpath", "expr": "Observation.value < 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP382", "op": "fhirpath", "expr": "(1 '[IU]/mL') > (1000 '[IU]/L')"}
+{"id": "FP383", "op": "fhirpath", "expr": "Observation.value > 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]/mL"}
+{"id": "FP384", "op": "fhirpath", "expr": "Observation.value > 1000 '[IU]/L'", "obs_value": "1", "obs_unit": "[IU]/mL", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP385", "op": "fhirpath", "expr": "(1 'mcg') = (1000 'ng')"}
+{"id": "FP386", "op": "fhirpath", "expr": "Observation.value = 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mcg"}
+{"id": "FP387", "op": "fhirpath", "expr": "Observation.value = 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP388", "op": "fhirpath", "expr": "(1 'mcg') ~ (1000 'ng')"}
+{"id": "FP389", "op": "fhirpath", "expr": "Observation.value ~ 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mcg"}
+{"id": "FP390", "op": "fhirpath", "expr": "Observation.value ~ 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP391", "op": "fhirpath", "expr": "(1 'mcg') < (1000 'ng')"}
+{"id": "FP392", "op": "fhirpath", "expr": "Observation.value < 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mcg"}
+{"id": "FP393", "op": "fhirpath", "expr": "Observation.value < 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP394", "op": "fhirpath", "expr": "(1 'mcg') > (1000 'ng')"}
+{"id": "FP395", "op": "fhirpath", "expr": "Observation.value > 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mcg"}
+{"id": "FP396", "op": "fhirpath", "expr": "Observation.value > 1000 'ng'", "obs_value": "1", "obs_unit": "mcg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP397", "op": "fhirpath", "expr": "(5 'mg') = (5 'MG')"}
+{"id": "FP398", "op": "fhirpath", "expr": "Observation.value = 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP399", "op": "fhirpath", "expr": "Observation.value = 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP400", "op": "fhirpath", "expr": "(5 'mg') ~ (5 'MG')"}
+{"id": "FP401", "op": "fhirpath", "expr": "Observation.value ~ 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP402", "op": "fhirpath", "expr": "Observation.value ~ 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP403", "op": "fhirpath", "expr": "(5 'mg') < (5 'MG')"}
+{"id": "FP404", "op": "fhirpath", "expr": "Observation.value < 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP405", "op": "fhirpath", "expr": "Observation.value < 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP406", "op": "fhirpath", "expr": "(5 'mg') > (5 'MG')"}
+{"id": "FP407", "op": "fhirpath", "expr": "Observation.value > 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP408", "op": "fhirpath", "expr": "Observation.value > 5 'MG'", "obs_value": "5", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP409", "op": "fhirpath", "expr": "(1 'cc') = (1 'mL')"}
+{"id": "FP410", "op": "fhirpath", "expr": "Observation.value = 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org", "obs_code": "cc"}
+{"id": "FP411", "op": "fhirpath", "expr": "Observation.value = 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP412", "op": "fhirpath", "expr": "(1 'cc') ~ (1 'mL')"}
+{"id": "FP413", "op": "fhirpath", "expr": "Observation.value ~ 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org", "obs_code": "cc"}
+{"id": "FP414", "op": "fhirpath", "expr": "Observation.value ~ 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP415", "op": "fhirpath", "expr": "(1 'cc') < (1 'mL')"}
+{"id": "FP416", "op": "fhirpath", "expr": "Observation.value < 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org", "obs_code": "cc"}
+{"id": "FP417", "op": "fhirpath", "expr": "Observation.value < 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP418", "op": "fhirpath", "expr": "(1 'cc') > (1 'mL')"}
+{"id": "FP419", "op": "fhirpath", "expr": "Observation.value > 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org", "obs_code": "cc"}
+{"id": "FP420", "op": "fhirpath", "expr": "Observation.value > 1 'mL'", "obs_value": "1", "obs_unit": "cc", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP421", "op": "fhirpath", "expr": "(1 'mg') = (1 'mcg')"}
+{"id": "FP422", "op": "fhirpath", "expr": "Observation.value = 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP423", "op": "fhirpath", "expr": "Observation.value = 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP424", "op": "fhirpath", "expr": "(1 'mg') ~ (1 'mcg')"}
+{"id": "FP425", "op": "fhirpath", "expr": "Observation.value ~ 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP426", "op": "fhirpath", "expr": "Observation.value ~ 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP427", "op": "fhirpath", "expr": "(1 'mg') < (1 'mcg')"}
+{"id": "FP428", "op": "fhirpath", "expr": "Observation.value < 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP429", "op": "fhirpath", "expr": "Observation.value < 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP430", "op": "fhirpath", "expr": "(1 'mg') > (1 'mcg')"}
+{"id": "FP431", "op": "fhirpath", "expr": "Observation.value > 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "FP432", "op": "fhirpath", "expr": "Observation.value > 1 'mcg'", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org"}
+{"id": "FP433", "op": "fhirpath", "expr": "Observation.value = 500 'mg'", "obs_value": "500"}
+{"id": "FP434", "op": "fhirpath", "expr": "Observation.value ~ 500 'mg'", "obs_value": "500"}
+{"id": "FP435", "op": "fhirpath", "expr": "Observation.value < 500 'mg'", "obs_value": "500"}
+{"id": "FP436", "op": "fhirpath", "expr": "Observation.value > 500 'mg'", "obs_value": "500"}
+{"id": "FP437", "op": "fhirpath", "expr": "Observation.value = 37 'Cel'", "obs_value": "37"}
+{"id": "FP438", "op": "fhirpath", "expr": "Observation.value ~ 37 'Cel'", "obs_value": "37"}
+{"id": "FP439", "op": "fhirpath", "expr": "Observation.value < 37 'Cel'", "obs_value": "37"}
+{"id": "FP440", "op": "fhirpath", "expr": "Observation.value > 37 'Cel'", "obs_value": "37"}
+{"id": "FP441", "op": "fhirpath", "expr": "1 year = 1 'a'"}
+{"id": "FP442", "op": "fhirpath", "expr": "1 year ~ 1 'a'"}
+{"id": "FP443", "op": "fhirpath", "expr": "1 second = 1 's'"}
+{"id": "FP444", "op": "fhirpath", "expr": "7 days = 1 'wk'"}
+{"id": "FP445", "op": "fhirpath", "expr": "0.001 'mg' ~ 0.009 'mg'"}
+{"id": "FP446", "op": "fhirpath", "expr": "0.001 'mg' = 0.009 'mg'"}
+{"id": "FP447", "op": "fhirpath", "expr": "1.0 'g' ~ 1000 'mg'"}
+{"id": "TQ001", "op": "fhirpath", "expr": "(1 'g').toQuantity('mg')"}
+{"id": "TQ002", "op": "fhirpath", "expr": "Observation.value.toQuantity('mg')", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "TQ003", "op": "fhirpath", "expr": "(1 'g').convertsToQuantity('mg')"}
+{"id": "TQ004", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mg')", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "TQ005", "op": "fhirpath", "expr": "(500 'mg').toQuantity('g')"}
+{"id": "TQ006", "op": "fhirpath", "expr": "Observation.value.toQuantity('g')", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ007", "op": "fhirpath", "expr": "(500 'mg').convertsToQuantity('g')"}
+{"id": "TQ008", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('g')", "obs_value": "500", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ009", "op": "fhirpath", "expr": "(150 '[lb_av]').toQuantity('kg')"}
+{"id": "TQ010", "op": "fhirpath", "expr": "Observation.value.toQuantity('kg')", "obs_value": "150", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "TQ011", "op": "fhirpath", "expr": "(150 '[lb_av]').convertsToQuantity('kg')"}
+{"id": "TQ012", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('kg')", "obs_value": "150", "obs_unit": "[lb_av]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[lb_av]"}
+{"id": "TQ013", "op": "fhirpath", "expr": "(70 '[in_i]').toQuantity('cm')"}
+{"id": "TQ014", "op": "fhirpath", "expr": "Observation.value.toQuantity('cm')", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "TQ015", "op": "fhirpath", "expr": "(70 '[in_i]').convertsToQuantity('cm')"}
+{"id": "TQ016", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('cm')", "obs_value": "70", "obs_unit": "[in_i]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[in_i]"}
+{"id": "TQ017", "op": "fhirpath", "expr": "(37 'Cel').toQuantity('[degF]')"}
+{"id": "TQ018", "op": "fhirpath", "expr": "Observation.value.toQuantity('[degF]')", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "TQ019", "op": "fhirpath", "expr": "(37 'Cel').convertsToQuantity('[degF]')"}
+{"id": "TQ020", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('[degF]')", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "TQ021", "op": "fhirpath", "expr": "(98.6 '[degF]').toQuantity('Cel')"}
+{"id": "TQ022", "op": "fhirpath", "expr": "Observation.value.toQuantity('Cel')", "obs_value": "98.6", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "TQ023", "op": "fhirpath", "expr": "(98.6 '[degF]').convertsToQuantity('Cel')"}
+{"id": "TQ024", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('Cel')", "obs_value": "98.6", "obs_unit": "[degF]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[degF]"}
+{"id": "TQ025", "op": "fhirpath", "expr": "(120 'mm[Hg]').toQuantity('kPa')"}
+{"id": "TQ026", "op": "fhirpath", "expr": "Observation.value.toQuantity('kPa')", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "TQ027", "op": "fhirpath", "expr": "(120 'mm[Hg]').convertsToQuantity('kPa')"}
+{"id": "TQ028", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('kPa')", "obs_value": "120", "obs_unit": "mm[Hg]", "obs_system": "http://unitsofmeasure.org", "obs_code": "mm[Hg]"}
+{"id": "TQ029", "op": "fhirpath", "expr": "(5.5 'mmol/L').toQuantity('umol/L')"}
+{"id": "TQ030", "op": "fhirpath", "expr": "Observation.value.toQuantity('umol/L')", "obs_value": "5.5", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "TQ031", "op": "fhirpath", "expr": "(5.5 'mmol/L').convertsToQuantity('umol/L')"}
+{"id": "TQ032", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('umol/L')", "obs_value": "5.5", "obs_unit": "mmol/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "mmol/L"}
+{"id": "TQ033", "op": "fhirpath", "expr": "(4.5 '10*3/uL').toQuantity('10*9/L')"}
+{"id": "TQ034", "op": "fhirpath", "expr": "Observation.value.toQuantity('10*9/L')", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "TQ035", "op": "fhirpath", "expr": "(4.5 '10*3/uL').convertsToQuantity('10*9/L')"}
+{"id": "TQ036", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('10*9/L')", "obs_value": "4.5", "obs_unit": "10*3/uL", "obs_system": "http://unitsofmeasure.org", "obs_code": "10*3/uL"}
+{"id": "TQ037", "op": "fhirpath", "expr": "(6.5 '%').toQuantity('1')"}
+{"id": "TQ038", "op": "fhirpath", "expr": "Observation.value.toQuantity('1')", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "TQ039", "op": "fhirpath", "expr": "(6.5 '%').convertsToQuantity('1')"}
+{"id": "TQ040", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('1')", "obs_value": "6.5", "obs_unit": "%", "obs_system": "http://unitsofmeasure.org", "obs_code": "%"}
+{"id": "TQ041", "op": "fhirpath", "expr": "(1 'mg').toQuantity('ug')"}
+{"id": "TQ042", "op": "fhirpath", "expr": "Observation.value.toQuantity('ug')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ043", "op": "fhirpath", "expr": "(1 'mg').convertsToQuantity('ug')"}
+{"id": "TQ044", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('ug')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ045", "op": "fhirpath", "expr": "(0.4 'kg').toQuantity('[lb_av]')"}
+{"id": "TQ046", "op": "fhirpath", "expr": "Observation.value.toQuantity('[lb_av]')", "obs_value": "0.4", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "TQ047", "op": "fhirpath", "expr": "(0.4 'kg').convertsToQuantity('[lb_av]')"}
+{"id": "TQ048", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('[lb_av]')", "obs_value": "0.4", "obs_unit": "kg", "obs_system": "http://unitsofmeasure.org", "obs_code": "kg"}
+{"id": "TQ049", "op": "fhirpath", "expr": "(1 'mL').toQuantity('uL')"}
+{"id": "TQ050", "op": "fhirpath", "expr": "Observation.value.toQuantity('uL')", "obs_value": "1", "obs_unit": "mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mL"}
+{"id": "TQ051", "op": "fhirpath", "expr": "(1 'mL').convertsToQuantity('uL')"}
+{"id": "TQ052", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('uL')", "obs_value": "1", "obs_unit": "mL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mL"}
+{"id": "TQ053", "op": "fhirpath", "expr": "(2 'h').toQuantity('min')"}
+{"id": "TQ054", "op": "fhirpath", "expr": "Observation.value.toQuantity('min')", "obs_value": "2", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "TQ055", "op": "fhirpath", "expr": "(2 'h').convertsToQuantity('min')"}
+{"id": "TQ056", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('min')", "obs_value": "2", "obs_unit": "h", "obs_system": "http://unitsofmeasure.org", "obs_code": "h"}
+{"id": "TQ057", "op": "fhirpath", "expr": "(140 'meq/L').toQuantity('mmol/L')"}
+{"id": "TQ058", "op": "fhirpath", "expr": "Observation.value.toQuantity('mmol/L')", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "TQ059", "op": "fhirpath", "expr": "(140 'meq/L').convertsToQuantity('mmol/L')"}
+{"id": "TQ060", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mmol/L')", "obs_value": "140", "obs_unit": "meq/L", "obs_system": "http://unitsofmeasure.org", "obs_code": "meq/L"}
+{"id": "TQ061", "op": "fhirpath", "expr": "(1 'g').toQuantity('mL')"}
+{"id": "TQ062", "op": "fhirpath", "expr": "Observation.value.toQuantity('mL')", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "TQ063", "op": "fhirpath", "expr": "(1 'g').convertsToQuantity('mL')"}
+{"id": "TQ064", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mL')", "obs_value": "1", "obs_unit": "g", "obs_system": "http://unitsofmeasure.org", "obs_code": "g"}
+{"id": "TQ065", "op": "fhirpath", "expr": "(100 'mg/dL').toQuantity('mmol/L')"}
+{"id": "TQ066", "op": "fhirpath", "expr": "Observation.value.toQuantity('mmol/L')", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "TQ067", "op": "fhirpath", "expr": "(100 'mg/dL').convertsToQuantity('mmol/L')"}
+{"id": "TQ068", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mmol/L')", "obs_value": "100", "obs_unit": "mg/dL", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg/dL"}
+{"id": "TQ069", "op": "fhirpath", "expr": "(10 '[IU]').toQuantity('mg')"}
+{"id": "TQ070", "op": "fhirpath", "expr": "Observation.value.toQuantity('mg')", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "TQ071", "op": "fhirpath", "expr": "(10 '[IU]').convertsToQuantity('mg')"}
+{"id": "TQ072", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mg')", "obs_value": "10", "obs_unit": "[IU]", "obs_system": "http://unitsofmeasure.org", "obs_code": "[IU]"}
+{"id": "TQ073", "op": "fhirpath", "expr": "(37 'Cel').toQuantity('1')"}
+{"id": "TQ074", "op": "fhirpath", "expr": "Observation.value.toQuantity('1')", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "TQ075", "op": "fhirpath", "expr": "(37 'Cel').convertsToQuantity('1')"}
+{"id": "TQ076", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('1')", "obs_value": "37", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "TQ077", "op": "fhirpath", "expr": "(1 'mg').toQuantity('mcg')"}
+{"id": "TQ078", "op": "fhirpath", "expr": "Observation.value.toQuantity('mcg')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ079", "op": "fhirpath", "expr": "(1 'mg').convertsToQuantity('mcg')"}
+{"id": "TQ080", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('mcg')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ081", "op": "fhirpath", "expr": "(1 'mg').toQuantity('MG')"}
+{"id": "TQ082", "op": "fhirpath", "expr": "Observation.value.toQuantity('MG')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ083", "op": "fhirpath", "expr": "(1 'mg').convertsToQuantity('MG')"}
+{"id": "TQ084", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('MG')", "obs_value": "1", "obs_unit": "mg", "obs_system": "http://unitsofmeasure.org", "obs_code": "mg"}
+{"id": "TQ085", "op": "fhirpath", "expr": "(1 'Cel').toQuantity('[degC]')"}
+{"id": "TQ086", "op": "fhirpath", "expr": "Observation.value.toQuantity('[degC]')", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}
+{"id": "TQ087", "op": "fhirpath", "expr": "(1 'Cel').convertsToQuantity('[degC]')"}
+{"id": "TQ088", "op": "fhirpath", "expr": "Observation.value.convertsToQuantity('[degC]')", "obs_value": "1", "obs_unit": "Cel", "obs_system": "http://unitsofmeasure.org", "obs_code": "Cel"}

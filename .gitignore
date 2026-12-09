@@ -1,0 +1,12 @@
+out/
+build/
+raw/
+scored/
+node_modules/
+target/
+runners/ucum-java/*.jar
+__pycache__/
+*.pyc
+corpus/.*.tmp
+# internal scouting notes (prior-art / crowding map) stay local
+scout/

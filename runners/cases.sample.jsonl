@@ -1,0 +1,146 @@
+{"id": "c001", "op": "validate", "unit": "mg"}
+{"id": "c002", "op": "validate", "unit": "ug"}
+{"id": "c003", "op": "validate", "unit": "mcg"}
+{"id": "c004", "op": "validate", "unit": "mg/dL"}
+{"id": "c005", "op": "validate", "unit": "mmol/L"}
+{"id": "c006", "op": "validate", "unit": "10*3/uL"}
+{"id": "c007", "op": "validate", "unit": "10^3/uL"}
+{"id": "c008", "op": "validate", "unit": "/uL"}
+{"id": "c009", "op": "validate", "unit": "%"}
+{"id": "c010", "op": "validate", "unit": "mm[Hg]"}
+{"id": "c011", "op": "validate", "unit": "Cel"}
+{"id": "c012", "op": "validate", "unit": "[degF]"}
+{"id": "c013", "op": "validate", "unit": "[in_i]"}
+{"id": "c014", "op": "validate", "unit": "kg/m2"}
+{"id": "c015", "op": "validate", "unit": "mL/min/{1.73_m2}"}
+{"id": "c016", "op": "validate", "unit": "{rbc}/[HPF]"}
+{"id": "c017", "op": "validate", "unit": "[iU]/L"}
+{"id": "c018", "op": "validate", "unit": "[IU]/L"}
+{"id": "c019", "op": "validate", "unit": "U/L"}
+{"id": "c020", "op": "validate", "unit": "meq/L"}
+{"id": "c021", "op": "validate", "unit": "mEq/L"}
+{"id": "c022", "op": "validate", "unit": "[pH]"}
+{"id": "c023", "op": "validate", "unit": "g/dL"}
+{"id": "c024", "op": "validate", "unit": "10.uN.s/(cm5.m2)"}
+{"id": "c025", "op": "validate", "unit": "mo"}
+{"id": "c026", "op": "validate", "unit": "a"}
+{"id": "c027", "op": "validate", "unit": "wk"}
+{"id": "c028", "op": "validate", "unit": "Torr"}
+{"id": "c029", "op": "validate", "unit": "[IR]"}
+{"id": "c030", "op": "validate", "unit": "[NTU]"}
+{"id": "c031", "op": "validate", "unit": "L"}
+{"id": "c032", "op": "validate", "unit": "l"}
+{"id": "c033", "op": "validate", "unit": "kg.m/s2"}
+{"id": "c034", "op": "validate", "unit": "m2"}
+{"id": "c035", "op": "validate", "unit": "1"}
+{"id": "c036", "op": "validate", "unit": ""}
+{"id": "c037", "op": "validate", "unit": "mg/kg/d"}
+{"id": "c038", "op": "validate", "unit": "kat/L"}
+{"id": "c039", "op": "validate", "unit": "[ppm]"}
+{"id": "c040", "op": "validate", "unit": "deg"}
+{"id": "c041", "op": "validate", "unit": "ml"}
+{"id": "c042", "op": "validate", "unit": "umol/L"}
+{"id": "c043", "op": "validate", "unit": "pmol/L"}
+{"id": "c044", "op": "validate", "unit": "[lb_av]"}
+{"id": "c045", "op": "validate", "unit": "[oz_av]"}
+{"id": "c046", "op": "validate", "unit": "g.m-2"}
+{"id": "c047", "op": "validate", "unit": "mg{total}"}
+{"id": "c048", "op": "validate", "unit": "{score}"}
+{"id": "c049", "op": "validate", "unit": "fL"}
+{"id": "c050", "op": "validate", "unit": "pg"}
+{"id": "c051", "op": "validate", "unit": "[ft_i]"}
+{"id": "c052", "op": "validate", "unit": "10*6/mL"}
+{"id": "c053", "op": "validate", "unit": "[drp]"}
+{"id": "c054", "op": "validate", "unit": "[HPF]"}
+{"id": "c055", "op": "validate", "unit": "s-1"}
+{"id": "c056", "op": "validate", "unit": "/min"}
+{"id": "c057", "op": "validate", "unit": "min-1"}
+{"id": "c058", "op": "validate", "unit": "ng/mL"}
+{"id": "c059", "op": "validate", "unit": "mg/24.h"}
+{"id": "c060", "op": "validate", "unit": "g/(24.h)"}
+{"id": "c061", "op": "validate", "unit": "mg/(24.h)"}
+{"id": "c062", "op": "validate", "unit": "mg/24h"}
+{"id": "c063", "op": "validate", "unit": "mmol/mol"}
+{"id": "c064", "op": "validate", "unit": "[arb'U]"}
+{"id": "c065", "op": "validate", "unit": "[mi_i]"}
+{"id": "c066", "op": "validate", "unit": "Ohm"}
+{"id": "c067", "op": "validate", "unit": "mho"}
+{"id": "c068", "op": "convert", "from": "g", "to": "mg", "value": "1"}
+{"id": "c069", "op": "convert", "from": "mg", "to": "g", "value": "500"}
+{"id": "c070", "op": "convert", "from": "[lb_av]", "to": "kg", "value": "150"}
+{"id": "c071", "op": "convert", "from": "kg", "to": "[lb_av]", "value": "70"}
+{"id": "c072", "op": "convert", "from": "Cel", "to": "[degF]", "value": "37"}
+{"id": "c073", "op": "convert", "from": "[degF]", "to": "Cel", "value": "98.6"}
+{"id": "c074", "op": "convert", "from": "Cel", "to": "K", "value": "37"}
+{"id": "c075", "op": "convert", "from": "[degF]", "to": "K", "value": "32"}
+{"id": "c076", "op": "convert", "from": "mm[Hg]", "to": "kPa", "value": "120"}
+{"id": "c077", "op": "convert", "from": "[in_i]", "to": "cm", "value": "70"}
+{"id": "c078", "op": "convert", "from": "[ft_i]", "to": "m", "value": "6"}
+{"id": "c079", "op": "convert", "from": "mg/dL", "to": "g/L", "value": "100"}
+{"id": "c080", "op": "convert", "from": "umol/L", "to": "mmol/L", "value": "88.4"}
+{"id": "c081", "op": "convert", "from": "10*3/uL", "to": "10*9/L", "value": "7.5"}
+{"id": "c082", "op": "convert", "from": "L", "to": "mL", "value": "1.5"}
+{"id": "c083", "op": "convert", "from": "h", "to": "min", "value": "2.5"}
+{"id": "c084", "op": "convert", "from": "d", "to": "h", "value": "1"}
+{"id": "c085", "op": "convert", "from": "wk", "to": "d", "value": "2"}
+{"id": "c086", "op": "convert", "from": "mo", "to": "d", "value": "1"}
+{"id": "c087", "op": "convert", "from": "a", "to": "d", "value": "1"}
+{"id": "c088", "op": "convert", "from": "a", "to": "mo", "value": "1"}
+{"id": "c089", "op": "convert", "from": "[oz_av]", "to": "g", "value": "1"}
+{"id": "c090", "op": "convert", "from": "kg/m2", "to": "g/cm2", "value": "25"}
+{"id": "c091", "op": "convert", "from": "mL/min", "to": "L/h", "value": "60"}
+{"id": "c092", "op": "convert", "from": "ug/kg/min", "to": "mg/kg/h", "value": "5"}
+{"id": "c093", "op": "convert", "from": "[iU]/L", "to": "[IU]/L", "value": "1"}
+{"id": "c094", "op": "convert", "from": "meq/L", "to": "mmol/L", "value": "140"}
+{"id": "c095", "op": "convert", "from": "mmol/L", "to": "mg/dL", "value": "5.5"}
+{"id": "c096", "op": "convert", "from": "mg", "to": "mL", "value": "1"}
+{"id": "c097", "op": "convert", "from": "Cel", "to": "[degF]", "value": "-40"}
+{"id": "c098", "op": "convert", "from": "[pH]", "to": "mol/L", "value": "7.4"}
+{"id": "c099", "op": "convert", "from": "%", "to": "1", "value": "50"}
+{"id": "c100", "op": "convert", "from": "mm[Hg]", "to": "cm[H2O]", "value": "10"}
+{"id": "c101", "op": "convert", "from": "[degF]", "to": "[degF]", "value": "101.3"}
+{"id": "c102", "op": "convert", "from": "mg", "to": "ug", "value": "0.125"}
+{"id": "c103", "op": "convert", "from": "g", "to": "[lb_av]", "value": "1000"}
+{"id": "c104", "op": "convert", "from": "m2", "to": "cm2", "value": "1.73"}
+{"id": "c105", "op": "convert", "from": "kat/L", "to": "umol/s/L", "value": "1"}
+{"id": "c106", "op": "convert", "from": "mol", "to": "1", "value": "1"}
+{"id": "c107", "op": "canonical", "unit": "mg/dL"}
+{"id": "c108", "op": "canonical", "unit": "10*3/uL"}
+{"id": "c109", "op": "canonical", "unit": "Cel"}
+{"id": "c110", "op": "canonical", "unit": "[degF]"}
+{"id": "c111", "op": "canonical", "unit": "mm[Hg]"}
+{"id": "c112", "op": "canonical", "unit": "kg/m2"}
+{"id": "c113", "op": "canonical", "unit": "[iU]/L"}
+{"id": "c114", "op": "canonical", "unit": "mL/min/{1.73_m2}"}
+{"id": "c115", "op": "canonical", "unit": "%"}
+{"id": "c116", "op": "canonical", "unit": "[pH]"}
+{"id": "c117", "op": "canonical", "unit": "meq/L"}
+{"id": "c118", "op": "canonical", "unit": "[lb_av]"}
+{"id": "c119", "op": "canonical", "unit": "a"}
+{"id": "c120", "op": "canonical", "unit": "mo"}
+{"id": "c121", "op": "commensurable", "from": "mg", "to": "g"}
+{"id": "c122", "op": "commensurable", "from": "mg/dL", "to": "mmol/L"}
+{"id": "c123", "op": "commensurable", "from": "Cel", "to": "K"}
+{"id": "c124", "op": "commensurable", "from": "Cel", "to": "[degF]"}
+{"id": "c125", "op": "commensurable", "from": "mL", "to": "L"}
+{"id": "c126", "op": "commensurable", "from": "%", "to": "1"}
+{"id": "c127", "op": "commensurable", "from": "[iU]", "to": "[IU]"}
+{"id": "c128", "op": "commensurable", "from": "U", "to": "kat"}
+{"id": "c129", "op": "commensurable", "from": "meq", "to": "mmol"}
+{"id": "c130", "op": "commensurable", "from": "mg", "to": "mL"}
+{"id": "c131", "op": "commensurable", "from": "h", "to": "a"}
+{"id": "c132", "op": "commensurable", "from": "kg/m2", "to": "g/cm2"}
+{"id": "c133", "op": "commensurable", "from": "mm[Hg]", "to": "Pa"}
+{"id": "c134", "op": "commensurable", "from": "{rbc}", "to": "1"}
+{"id": "c135", "op": "compare", "cmp": "=", "from": "g", "value": "1", "to": "mg", "value2": "1000"}
+{"id": "c136", "op": "compare", "cmp": "=", "from": "mg", "value": "5", "to": "g", "value2": "5"}
+{"id": "c137", "op": "compare", "cmp": "~", "from": "mg", "value": "0.001", "to": "mg", "value2": "0.009"}
+{"id": "c138", "op": "compare", "cmp": "<", "from": "g", "value": "1", "to": "mg", "value2": "500"}
+{"id": "c139", "op": "compare", "cmp": ">", "from": "kg", "value": "1", "to": "g", "value2": "999"}
+{"id": "c140", "op": "compare", "cmp": "=", "from": "Cel", "value": "37", "to": "[degF]", "value2": "98.6"}
+{"id": "c141", "op": "compare", "cmp": "=", "from": "mo", "value": "1", "to": "d", "value2": "30"}
+{"id": "c142", "op": "compare", "cmp": "=", "from": "a", "value": "1", "to": "mo", "value2": "12"}
+{"id": "c143", "op": "compare", "cmp": "~", "from": "[lb_av]", "value": "1", "to": "kg", "value2": "0.45359237"}
+{"id": "c144", "op": "compare", "cmp": "=", "from": "mmol/L", "value": "1", "to": "mg/dL", "value2": "18"}
+{"id": "c145", "op": "compare", "cmp": "=", "from": "[in_i]", "value": "1", "to": "cm", "value2": "2.54"}
+{"id": "c146", "op": "compare", "cmp": "<", "from": "mg/dL", "value": "100", "to": "g/L", "value2": "2"}

@@ -1,0 +1,10 @@
+github.com/gofhir/ucum/v4 v4.5.4 h1:lgeGgo4TlD75FEkj7Fs8VCe6z05INBEzzcrSCuHzwP4=
+github.com/gofhir/ucum/v4 v4.5.4/go.mod h1:6p4tpMCnF/AhRAq1B9W7wHyJ1zOUyai/sxSi+B61wa0=
+github.com/google/go-cmp v0.5.9 h1:O2Tfq5qg4qc4AmwVlvv0oLiVAGB7enBSJ2x2DqQFi38=
+github.com/google/go-cmp v0.5.9/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
+github.com/iimos/ucum v0.0.4 h1:IXeGdRDnJwRX6Bk17oJoC+lHhp6sJJ+8dlWG0CAmPbo=
+github.com/iimos/ucum v0.0.4/go.mod h1:GLkwylGGfhLPvLSpmbgJr52tmpq+3EBh0LYSQR3i8MY=
+github.com/mattwiller/mu v0.3.0 h1:5ynnGp2xxL4OaN0Ttie9QnCY+DMufQke0/a4294bRvQ=
+github.com/mattwiller/mu v0.3.0/go.mod h1:7f50Pz7+UZcohmU/Q1Vmhcbya8+bbsWqPACXyF+AvF8=
+gotest.tools/v3 v3.5.2 h1:7koQfIKdy+I8UTetycgUqXWSDwpgv193Ka+qRsmBY8Q=
+gotest.tools/v3 v3.5.2/go.mod h1:LtdLGcnqToBH83WByAAi/wiwSFCArdFIUV/xxN4pcjA=

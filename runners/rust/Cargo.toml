@@ -1,0 +1,22 @@
+[package]
+name = "ucum-audit-rust-runners"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Two independent Rust UCUM implementations, one binary each.
+[dependencies]
+octofhir-ucum = { version = "=0.9.3", default-features = false, features = ["platform-math"] }
+ucum-units = "=0.1.0"
+serde_json = "1"
+
+[[bin]]
+name = "run-octofhir"
+path = "src/bin/run-octofhir.rs"
+
+[[bin]]
+name = "run-ucum-units"
+path = "src/bin/run-ucum-units.rs"
+
+[profile.release]
+opt-level = 1

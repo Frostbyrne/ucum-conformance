@@ -1,0 +1,124 @@
+{
+ "UcumFunctionalTests.xml": {
+  "summary": {
+   "validation": {
+    "total": 558,
+    "pass": 557,
+    "exact": 557
+   },
+   "displayNameGeneration": {
+    "total": 9,
+    "pass": 9,
+    "exact": 9
+   },
+   "conversion": {
+    "total": 30,
+    "pass": 30,
+    "exact": 22
+   },
+   "multiplication": {
+    "total": 2,
+    "pass": 2,
+    "exact": 2
+   },
+   "division": {
+    "total": 3,
+    "pass": 3,
+    "exact": 1
+   }
+  },
+  "failures": [
+   {
+    "section": "validation",
+    "id": "g-15",
+    "case": {
+     "id": "g-15",
+     "unit": "m99999999999999999999",
+     "valid": "false",
+     "reason": "the exponent is not a valid number"
+    },
+    "oracle": "valid exponent_beyond_evaluation_limit"
+   }
+  ]
+ },
+ "UcumFunctionalTests.2.xml": {
+  "summary": {
+   "validation": {
+    "total": 525,
+    "pass": 523,
+    "exact": 523
+   },
+   "displayNameGeneration": {
+    "total": 8,
+    "pass": 7,
+    "exact": 7
+   },
+   "conversion": {
+    "total": 29,
+    "pass": 27,
+    "exact": 22
+   },
+   "multiplication": {
+    "total": 2,
+    "pass": 2,
+    "exact": 2
+   }
+  },
+  "failures": [
+   {
+    "section": "validation",
+    "id": "1-103",
+    "case": {
+     "id": "1-103",
+     "unit": "",
+     "valid": "true"
+    },
+    "oracle": "empty string is not a UCUM term (BNF <main-term>); HL7 v3/FHIR conventions may treat a missing unit as '1'"
+   },
+   {
+    "section": "validation",
+    "id": "k=1=049",
+    "case": {
+     "id": "k=1=049",
+     "unit": "g.m/{hb}m2",
+     "valid": "true"
+    },
+    "oracle": "unexpected 'm' at position 8 in 'g.m/{hb}m2'"
+   },
+   {
+    "section": "displayNameGeneration",
+    "id": "2-108",
+    "case": {
+     "id": "2-108",
+     "unit": "4.[pi].10*-7.N/A2",
+     "display": "4 * (the number pi) * (the number ten for arbitrary powers ^ -7) * (Newton) / (Amp\u00e8re ^ 2)"
+    },
+    "oracle": "4 * (the number pi) * (the number ten for arbitrary powers ^ -7) * (newton) / (amp\u00e8re ^ 2)"
+   },
+   {
+    "section": "conversion",
+    "id": "3-111",
+    "case": {
+     "id": "3-111",
+     "value": "6.3",
+     "srcUnit": "s/m/mg",
+     "dstUnit": "s.m-1.g-1",
+     "outcome": "0.0063"
+    },
+    "oracle": "6300"
+   },
+   {
+    "section": "conversion",
+    "id": "3-115",
+    "case": {
+     "id": "3-115",
+     "value": "6.3",
+     "srcUnit": "s/4.m",
+     "dstUnit": "s/m",
+     "outcome": "1.6"
+    },
+    "oracle": "not commensurable: m.s vs m-1.s"
+   }
+  ]
+ }
+}
