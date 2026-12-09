@@ -1,0 +1,472 @@
+[
+ {
+  "impl": "^hapi-fhirpath-r4$",
+  "pattern": "",
+  "got": "HAPI-0274",
+  "severity": "",
+  "label": "every quantity '=', '~', '<' (and '>' on resource quantities) throws UnsupportedOperationException HAPI-0274: FhirPathR4's HapiWorkerContext.getUcumService() throws instead of returning a UCUM service, and the engine calls it for any quantity comparison",
+  "issue": "none found"
+ },
+ {
+  "impl": "^hapi-fhirpath-r4$|^hl7core-fhirpath-r5$|^fhirpathpy$|^firely-fhirpath$",
+  "pattern": "R7",
+  "severity": "S4",
+  "label": "convertsToQuantity(unit) raises an error instead of returning false for non-convertible units (function with unit argument not implemented)",
+  "issue": ""
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "small numeric deviation",
+  "severity": "S4",
+  "label": "bundled essence 1.9 constants (Avogadro 6.0221367e23, atomic mass unit): mol-, U- and kat-based values off by ~7e-7",
+  "issue": ""
+ },
+ {
+  "impl": "^ucum-lhc$",
+  "pattern": "small numeric deviation",
+  "severity": "S4",
+  "label": "bundled essence 2.1 constants (Avogadro 6.0221367e23) and double rounding",
+  "issue": ""
+ },
+ {
+  "impl": "^hapi-ucumutil$",
+  "pattern": "small numeric deviation|correctly rounded",
+  "severity": "S4",
+  "label": "normalised values carry the old Avogadro constant (6.0221367e23, essence of ucum-java 1.0.9 on HAPI's classpath) and are rounded to the input's precision ([degF] path: setScale(precision))",
+  "issue": ""
+ },
+ {
+  "impl": "^ucum-java$",
+  "pattern": "small numeric deviation|correctly rounded",
+  "severity": "S4",
+  "label": "significant-figure propagation rounds results to the input's precision (70 [in_i] -> 178 cm; 0 [degF] -> 460 [degR])",
+  "issue": "design (Decimal precision model)"
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "small numeric deviation",
+  "severity": "S4",
+  "label": "Pint's mm[Hg] / m[H2O] constants instead of UCUM's (mm[Hg] = 133.322387415 Pa vs 133.322 Pa, +2.9 ppm)",
+  "issue": "dalito/ucumvert#89 (open)"
+ },
+ {
+  "impl": "^fhirpath-js$|^firely-fhirpath$|^hl7core-fhirpath-r5$",
+  "pattern": "R1-cal",
+  "severity": "",
+  "label": "calendar durations: 1 year = 1 'a' gives empty instead of false (N1 6.1.1 example)",
+  "issue": ""
+ },
+ {
+  "impl": "^fhirpathpy$",
+  "pattern": "R4",
+  "severity": "S4",
+  "label": "'=' with an invalid unit gives false instead of empty",
+  "issue": ""
+ },
+ {
+  "impl": "^ucum-java$|^hapi-ucumutil$",
+  "pattern": "special-unit conversion \\((Cel|\\[degF\\])\\)|special unit \\((Cel|\\[degF\\])\\)",
+  "input": "degRe|degF|Cel",
+  "severity": "S1",
+  "label": "Cel <-> [degF] (and [degRe]) conversion applies the wrong offset: 37 Cel -> 98.33 [degF], 98.6 [degF] -> 36.85 Cel (canonical K values are right; direct convert() between two special units is wrong)",
+  "issue": "FHIR/Ucum-java#41 (open since 2023-07)"
+ },
+ {
+  "impl": "^ucum-java$|^hapi-ucumutil$",
+  "pattern": "special",
+  "input": "pH|Np|B\\[SPL\\]|'B'",
+  "severity": "S1",
+  "label": "logarithmic special units ([pH], Np, B[SPL]) are converted as if linear: 7.4 [pH] -> mol/L returns 7.4; canonical([pH]) is a factor, not 10^-pH",
+  "issue": "none found (scout S3 noted [pH])"
+ },
+ {
+  "impl": "^ucum-java$|^hapi-ucumutil$",
+  "pattern": "wrong (conversion|canonical) factor: ratio",
+  "input": "cup_us|foz_us|lb_av\\]/\\[in_i\\]",
+  "severity": "S1",
+  "label": "Decimal significance tracking loses digits inside multi-step unit definitions: 1 [foz_us] -> 2.95e-5 m3 (exact 2.9574e-5, -0.25 %), 2 [cup_us] -> 474 mL (exact 473.18)",
+  "issue": "related: FHIR/Ucum-java PR #67 'Fix edge-case bugs in Decimal arithmetic' (open); gofhir's unfiled Decimal.divide finding"
+ },
+ {
+  "impl": "^ucum-java$",
+  "pattern": "too few significant figures",
+  "severity": "S1",
+  "label": "result rounded to the input's significant figures even when that loses > 1 %: 6.3 s/4/m -> 1.6 s/m (exact 1.575)",
+  "issue": "design (Decimal precision model); cf. official test 3-115"
+ },
+ {
+  "impl": "^ucum-java$",
+  "pattern": "converts non-commensurable|says non-commensurable",
+  "severity": "S2",
+  "label": "arbitrary units treated as dimensionless: [IU]/L -> /L, [arb'U] -> [IU], [CFU] -> [PFU] all convert 1:1 (UCUM 24-25: arbitrary units are never commensurable)",
+  "issue": "unfiled (gofhir/ucum class 'arbitrary-dimensionless', docs/plans/002-java-issues.md)"
+ },
+ {
+  "impl": "^ucum-java$|^hapi-ucumutil$",
+  "pattern": "invalid unit|normalises invalid",
+  "severity": "S2",
+  "label": "parser accepts malformed strings: spaces in annotations ('mg{x y}'), '' (empty), and via HAPI 1.0.9 also 'mg//dL', 'mg)', '{a}{b}', '-1', '(/s)'",
+  "issue": "unfiled (gofhir/ucum 002-java-issues.md lists '', 'm//s', 'm)', '{a}{b}')"
+ },
+ {
+  "impl": "^ucum-java$|^hapi-ucumutil$",
+  "pattern": "special unit \\(Cel\\)",
+  "input": "mCel",
+  "severity": "S3",
+  "label": "prefixed special unit mCel not handled ('Not handled yet (special unit with offset from 0 at intersect)')",
+  "issue": ""
+ },
+ {
+  "impl": "^hapi-fhirpath-r4$",
+  "pattern": "^\\[R2",
+  "severity": "S1",
+  "label": "'>' (also '>=', '<=') on two Quantity literals compares Quantity.unit, which is null for UCUM literals (the unit is only in code), so units are ignored: 100 'mg/dL' > 1 'g/L' is true, 500 'mg' > 1 'g' is true (org.hl7.fhir.r4 6.10.3 opGreater; '<' uses code and is not affected)",
+  "issue": "none found; absent in org.hl7.fhir.core 7.0.10 (comparison rewritten) but HAPI 9.0.0 pins core 6.10.3"
+ },
+ {
+  "impl": "^hapi-fhirpath-r4$",
+  "pattern": "^\\[R[348]",
+  "severity": "S2",
+  "label": "same '>' defect with non-commensurable / invalid / unit-less quantities: 100 'mg/dL' > 5.5 'mmol/L' is true, 1 'g' > 1 'mL' is false instead of empty",
+  "issue": "none found; core 6.10.3 only"
+ },
+ {
+  "impl": "^hapi-fhirpath-r4$",
+  "pattern": "error\\)? for commensurable|no answer \\(error\\)",
+  "severity": "S3",
+  "label": "every quantity '=', '~', '<' (and '>' on resource quantities) throws UnsupportedOperationException HAPI-0274: FhirPathR4's HapiWorkerContext.getUcumService() throws instead of returning a UCUM service, and the engine calls it for any quantity comparison",
+  "issue": "none found"
+ },
+ {
+  "impl": "^hapi-fhirpath-r4$|^hl7core-fhirpath-r5$",
+  "pattern": "toQuantity|convertsToQuantity|refuses valid conversion|says commensurable units are not",
+  "severity": "S3",
+  "label": "toQuantity(unit) / convertsToQuantity(unit) rejected at parse time ('The function \"toQuantity\" requires 0 parameters'), although N1 5.5.7 defines the optional unit argument",
+  "issue": "none found"
+ },
+ {
+  "impl": "^hl7core-fhirpath-r5$",
+  "pattern": "",
+  "input": "Cel|degF|'K'",
+  "severity": "S1",
+  "label": "special units: '~' returns false for equal temperatures (37 'Cel' ~ 98.6 '[degF]' is false, while '=' gives empty)",
+  "issue": "none found"
+ },
+ {
+  "impl": "^fhirpath-js$",
+  "pattern": "",
+  "input": "meq",
+  "severity": "S1",
+  "label": "140 'meq/L' ~ 140 'mmol/L' is false (eq conversion refused, so equivalence falls back to false); UCUM 2.2: eq = mol",
+  "issue": "design (LHNCBC/ucum-lhc#18)"
+ },
+ {
+  "impl": "^hl7core-fhirpath-r5$|^fhirpath-js$",
+  "pattern": "^\\[R1",
+  "input": "~",
+  "severity": "S1",
+  "label": "'~' on different units is evaluated in the coarser canonical unit and then rounded to the least precise operand, so 500 'mg' ~ 1 'g', 1 'g' ~ 999 'mg' and 0.9 'L' ~ 1000 'mL' are true (N1 6.1.2: compare in the most granular unit)",
+  "issue": "none found"
+ },
+ {
+  "impl": "^hl7core-fhirpath-r5$",
+  "pattern": "no answer \\(empty\\)",
+  "input": "Cel|degF|'K'",
+  "severity": "S3",
+  "label": "special units: '=', '<', '>' between Cel, [degF] and K give empty",
+  "issue": "none found"
+ },
+ {
+  "impl": "^hl7core-fhirpath-r5$|^firely-fhirpath$",
+  "pattern": "R8",
+  "severity": "S1",
+  "label": "a UCUM valueQuantity without code is treated as unit '1': Observation.value(6.5, unit '%', no code) > 0.065 '1' is true",
+  "issue": "none found"
+ },
+ {
+  "impl": "^medplum$",
+  "pattern": "R1-dec",
+  "severity": "S1",
+  "label": "'=' and '~' on quantities use a fixed absolute tolerance of 0.01: 0.001 'mg' = 0.009 'mg' is true",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^medplum$",
+  "pattern": "R1-cal",
+  "severity": "S1",
+  "label": "calendar durations: 1 year = 1 'a' is true and 7 days = 1 'wk' is false (N1 6.1.1 examples)",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^medplum$",
+  "pattern": "",
+  "severity": "S1",
+  "label": "no UCUM in FHIRPath, commensurable units: '=' is false whenever the unit strings differ (1 'g' = 1000 'mg' is false) and '<'/'>' compare the bare numbers (1 'g' < 1000 'mg' is true, 500 'mg' < 1 'g' is false)",
+  "issue": "unfiled (Medplum packages/core/src/fhirpath)"
+ },
+ {
+  "impl": "^medplum$",
+  "pattern": "",
+  "severity": "S2",
+  "label": "no UCUM in FHIRPath, non-commensurable / invalid units: '<'/'>' still compare the numbers (100 'mg/dL' > 5.5 'mmol/L' is true; 1 'mcg' < 1000 'ng' is true), 1 'g' = 1 'mL' is true, convertsToQuantity(unit) is always true",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^medplum$",
+  "pattern": "",
+  "severity": "S4",
+  "label": "shape deviations: toQuantity(unit) returns the input unchanged; '=' with an invalid unit gives false instead of empty",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^fhirpathpy$",
+  "pattern": "^\\[R1",
+  "input": "500 'mg'|999 'mg'",
+  "severity": "S1",
+  "label": "hard-coded conversion table with integer rounding: 500 'mg' = 1 'g' is true, 1 'g' ~ 999 'mg' is true",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^fhirpathpy$",
+  "pattern": "^\\[R1",
+  "severity": "S1",
+  "label": "no UCUM library: '='/'~' are false for any unit pair outside a 4-entry table (1 'L' = 1000 'mL' is false)",
+  "issue": "unfiled"
+ },
+ {
+  "impl": "^fhirpathpy$",
+  "pattern": "",
+  "severity": "S3",
+  "label": "no UCUM library: '<'/'>' on quantities raise TypeError, toQuantity(unit) only knows m/cm/mm, kg/lbs, g/mg and calendar units, convertsToQuantity(unit) is not implemented",
+  "issue": "unfiled (beda-software/fhirpath-py#79 is only about comparators)"
+ },
+ {
+  "impl": "^firely-fhirpath$",
+  "pattern": "^\\[R1",
+  "severity": "S1",
+  "label": "no unit conversion: '~' returns false for commensurable quantities with different units (1 'g' ~ 1000 'mg'); N1 lets engines skip conversion, but the false is silent",
+  "issue": "FirelyTeam/firely-net-sdk#3726 (no unit conversion in comparisons)"
+ },
+ {
+  "impl": "^firely-fhirpath$",
+  "pattern": "",
+  "severity": "S3",
+  "label": "no unit conversion: '=', '<', '>' give empty for different units; toQuantity / convertsToQuantity are unknown functions ('Unknown symbol')",
+  "issue": "FirelyTeam/firely-net-sdk#3726"
+ },
+ {
+  "impl": "^fhirpath-js$",
+  "pattern": "R7",
+  "severity": "",
+  "label": "convertsToQuantity(unit) throws 'convertsToQuantity expects no params' (N1 5.5.7 defines the unit argument)",
+  "issue": "none found"
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "LPF",
+  "severity": "S1",
+  "label": "[LPF] has magnitude 1 in ucumDefs.min.json although its definition is 100 [HPF]-equivalents: 4.5 /[HPF] -> /[LPF] gives 4.5 (exact 450); canonical(/[LPF]) = 1",
+  "issue": "none found"
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "degRe",
+  "severity": "S1",
+  "label": "Cel -> [degRe] (Réaumur) gives -25.03 for 37 Cel (exact 29.6)",
+  "issue": "none found (obsolete unit, low clinical exposure)"
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "'(m|u)?mol(/L)?'(, | ->)",
+  "severity": "S3",
+  "label": "mol handled as its own dimension (UCUM 2.2: mol = 6.02214076e23, a dimensionless count): mmol/L -> /L and mol -> 10*23 refused",
+  "issue": ""
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "eq|osm",
+  "severity": "S3",
+  "label": "eq/osm conversions refused without an explicit charge (deliberate safety design; UCUM 2.2 defines eq = mol)",
+  "issue": "LHNCBC/ucum-lhc#18 (closed; valence API)"
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "pH",
+  "severity": "S3",
+  "label": "[pH] conversions refused",
+  "issue": ""
+ },
+ {
+  "impl": "^fhirpath-js$|^ucum-lhc$",
+  "pattern": "",
+  "input": "IU",
+  "severity": "S3",
+  "label": "[IU]-based conversions refused",
+  "issue": ""
+ },
+ {
+  "impl": "^fhirpath-js$",
+  "pattern": "^\\[R[1-4]",
+  "severity": "",
+  "label": "meq vs mmol comparisons give empty (inherits ucum-lhc's eq refusal)",
+  "issue": ""
+ },
+ {
+  "impl": "^ucum-lhc$",
+  "pattern": "whitespace|INVALID|unknown symbol 'Torr'|invalid unit",
+  "severity": "S2",
+  "label": "accepts leading/trailing whitespace (' mg/dL') and the 2.1-only atom 'Torr' (bundled essence 2.1)",
+  "issue": "rlueder/ucum#10 notes Torr (not an ucum-lhc issue)"
+ },
+ {
+  "impl": "^ucum-lhc$",
+  "pattern": "got 0.005, expected 0",
+  "severity": "S1",
+  "label": "'0.5.mg' read as 0.5 mg (UCUM: factors are integers, so 0.5.mg = 0 x 5 x mg); intent-preserving, spec-divergent",
+  "issue": ""
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "compare API: wrong result",
+  "severity": "S1",
+  "label": "TryCompare compares canonical *strings* ordinally (String.Compare(LeftSearchableString)), not numbers: 1 'g' vs 1000 'mg' is 'less than', 2000 'kcal' vs 8368 'kJ' not equal",
+  "issue": "none found (contradicts IMetricService.TryCompare doc comment)"
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "compare API: non-commensurable",
+  "severity": "S2",
+  "label": "TryCompare succeeds for different dimensions (1 'g' vs 1 'mL' returns an ordering) although documented to fail",
+  "issue": "none found"
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "compare API",
+  "severity": "S3",
+  "label": "TryCompare refuses special units and some valid pairs",
+  "issue": ""
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "ratio got/expected = 12",
+  "severity": "S1",
+  "label": "annotation product '{a}.{b}' canonicalises to the number 12",
+  "issue": "related: FirelyTeam/Fhir.Metrics#26 (closed, {a}/{b} crash)"
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "",
+  "severity": "S2",
+  "label": "lenient parser and arbitrary units: accepts 'mg//dL', 'mg/', non-ASCII annotations; converts [IU]/L -> /L and [arb'U] -> [IU] 1:1",
+  "issue": ""
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "",
+  "input": "Cel|degF|pH|B\\[|Np|'B'",
+  "severity": "S3",
+  "label": "no special units at all (Cel, [degF], [pH], B, Np): conversion and canonicalisation fail",
+  "issue": "FirelyTeam/Fhir.Metrics#1, #7 (open since 2017/2018)"
+ },
+ {
+  "impl": "^fhir-metrics$",
+  "pattern": "",
+  "severity": "S3",
+  "label": "parser/essence gaps: numeric factors in parentheses (mmol/(8.h)), annotations in conversions, mol/eq, 10* powers and some atoms fail (bundled essence 1.9, 2013)",
+  "issue": ""
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "input": "\\[Cal\\]",
+  "severity": "S1",
+  "label": "[Cal] (nutrition Calorie = kcal) mapped to the small calorie: 2000 [Cal] -> 2 kcal",
+  "issue": "none found"
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "input": "in_i'Hg",
+  "severity": "S1",
+  "label": "[in_i'Hg] uses Pint's inch of mercury (3386.39 Pa) instead of UCUM's m[Hg]-derived value: +0.28 %",
+  "issue": "related: dalito/ucumvert#89 (mm[Hg] factor)"
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "input": "LPF",
+  "severity": "S1",
+  "label": "[LPF] mapped to 1 (UCUM: 100)",
+  "issue": ""
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "input": "Np",
+  "severity": "S1",
+  "label": "Np -> B uses Pint's neper definition (factor 2 off)",
+  "issue": ""
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "severity": "S2",
+  "label": "Pint dimensionality makes arbitrary units dimensionless ([IU]/L -> /L, [CFU] -> [PFU] convert 1:1) and the grammar accepts '10+3/uL', '{a}{b}', '(/s)'",
+  "issue": ""
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "input": "mol|eq|osm",
+  "severity": "S3",
+  "label": "mol is a Pint base dimension, so UCUM's mol = 6.02214076e23 (dimensionless count) conversions fail (mmol/L -> /L)",
+  "issue": ""
+ },
+ {
+  "impl": "^ucumvert$",
+  "pattern": "",
+  "severity": "S3",
+  "label": "[pH], mCel, g%, m0 and '0.5.mg' not supported (lark VisitError / Pint offset-unit errors)",
+  "issue": ""
+ },
+ {
+  "impl": "^gofhir$|^iimos$|^mu$|^ucum-units$|^octofhir-ucum$",
+  "pattern": "invalid",
+  "severity": "S2",
+  "label": "grammar accepts strings the UCUM BNF rejects: '(/s)', 'm.(/s)' (solidus inside parentheses), and per library '-1', 'm.-2', 'm-', '10+3/uL', non-ASCII or spaced annotations",
+  "issue": ""
+ },
+ {
+  "impl": "^iimos$",
+  "pattern": "annotation|proper unit",
+  "severity": "S3",
+  "label": "annotations block conversion: {cells}/uL -> /uL refused; % vs {ratio} not commensurable",
+  "issue": ""
+ },
+ {
+  "impl": "^mu$|^octofhir-ucum$",
+  "pattern": "special unit",
+  "severity": "S3",
+  "label": "no canonical (linear) form for special units (documented for mu; octofhir for log units only)",
+  "issue": "documented behaviour"
+ },
+ {
+  "impl": "^mu$|^octofhir-ucum$",
+  "pattern": "",
+  "severity": "S3",
+  "label": "rejects '0.5.mg' (zero factor) and/or the empty annotation '{}'",
+  "issue": ""
+ },
+ {
+  "impl": "^ucum-units$|^gofhir$",
+  "pattern": "arbitrary",
+  "severity": "S3",
+  "label": "[IU] and [iU] not interconvertible",
+  "issue": ""
+ }
+]

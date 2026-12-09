@@ -102,10 +102,9 @@ def convert_expect(value, s, d):
             e["ambiguous"], e["ambiguity"] = True, "annotation after a number or ')' (grammar extension)"
     if re.match(r"^\d+\.", s) and sa.get("kind") == "special" or re.match(r"^\d+\.", d) and da.get("kind") == "special":
         e["ambiguous"], e["ambiguity"] = True, "numeric factor on a special unit (2.Cel): oracle reads it as the UCUM 22.4 scale; not settled"
-    if s != d and sa.get("kind") == "arbitrary" and da.get("kind") == "arbitrary" and \
-            {"[IU]", "[iU]"} & set(sa.get("arbitrary_atoms", [])) and {"[IU]", "[iU]"} & set(da.get("arbitrary_atoms", [])) and \
-            ("[IU]" in s) != ("[IU]" in d):
-        e["ambiguous"], e["ambiguity"] = True, "[IU] vs [iU]: essence defines [IU] := 1 [iU], UCUM 24 says arbitrary units never compare"
+    if s != d and sa.get("kind") == "arbitrary" and da.get("kind") == "arbitrary" and rp["ok"]:
+        # includes [IU] vs [iU] (essence: [IU] := 1 [iU]) and prefix-scaled forms (m[IU]/mL -> [IU]/L)
+        e["ambiguous"], e["ambiguity"] = True, "arbitrary unit on both sides: UCUM 24-25 do not settle whether rescaling the same arbitrary unit is a conversion"
     if "%[slope]" in s or "%[slope]" in d:
         e["ambiguous"], e["ambiguity"] = True, "%[slope]: essence <function> says deg, definition text says rad"
     if s == "" or d == "":
@@ -409,6 +408,11 @@ def build_fhirpath():
     cases, exps = [], []
 
     def add(cid, expr, exp, note, obs=None, variant="literal"):
+        if exp.get("expected") in ("true", "false"):
+            # an engine that cannot answer a well-defined boolean question fails a valid comparison (S3)
+            for k in ("empty", "error"):
+                if k not in exp["accept"]:
+                    exp["severity"].setdefault(k, "S3")
         c = {"id": cid, "op": "fhirpath", "expr": expr}
         if obs:
             c.update(obs)
