@@ -53,3 +53,4 @@ as is. Before filing, re-run the snippet yourself.
   and drafting); I re-ran the snippet myself."
 
 | 2026-12-09 | dalito/ucumvert#90: maintainer fixed items 1-4 in PR #91 ([Cal]=1 kcal_th, [LPF]=100 [HPF], [in_i'Hg]/[in_i'H2O], arbitrary units get own dimensions); item 5 (Np) kept as ISO 80000-3 by design | fixed upstream (4/5) |
+| 2026-12-10 | LHNCBC/ucum-lhc#63: acknowledged by NLM maintainer (yuriy-sedinkin), will look into it | acknowledged |
